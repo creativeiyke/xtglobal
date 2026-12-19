@@ -409,6 +409,24 @@
   /* ---------- Vector assistant ---------- */
   const pn = $('.pn'), pnb = $('.pn-b'), dock = $('.dock');
   let typing = null, waitT = null;
+  // on phones, step the floating button aside while the In Focus arrows sit underneath it, so they can be tapped
+  (function dockClear() {
+    const nav = $('.hcard-nav');
+    if (!nav || !dock) return;
+    let queued = false;
+    function check() {
+      queued = false;
+      const n = nav.getBoundingClientRect(), d = dock.getBoundingClientRect();
+      const small = innerWidth <= 820 && pn.hidden;
+      const hit = small && n.bottom > d.top - 8 && n.top < d.bottom + 8 && n.right > d.left - 8 && n.left < d.right + 8;
+      dock.classList.toggle('dock-off', hit);
+    }
+    const q = () => { if (!queued) { queued = true; requestAnimationFrame(check); } };
+    addEventListener('scroll', q, { passive: true });
+    addEventListener('resize', q);
+    setInterval(check, 600);
+    check();
+  })();
   function pnHome() {
     pnb.innerHTML = '<p>Ask me anything about how we deliver. Try one of these:</p>' + QA.map((x, i) => `<button type="button" class="qb" data-q="${i}">${esc(x.q)}</button>`).join('');
   }
@@ -519,7 +537,7 @@
       const ent = sm(entry);
       const rowX = lerp(w * 0.98, mob ? w * 0.06 : w * 0.3, ent), rowY = h * (mob ? 0.64 : 0.56) - th / 2;
       tiles.forEach((t, i) => {
-        const ci = sm(clamp01((r - i * 0.025) / 0.17));
+        const ci = sm(clamp01((r - i * 0.02) / 0.13));
         const x0 = rowX + i * (tw + gap) + tw / 2, y0 = rowY + th / 2;
         const x = lerp(x0, cx0, ci) - tw / 2, y = lerp(y0, cy0, ci) - th / 2;
         t.style.width = tw + 'px'; t.style.height = th + 'px';
@@ -527,10 +545,10 @@
         t.style.opacity = (1 - clamp01((ci - 0.55) / 0.45)).toFixed(3);
       });
       // the chevron forms where the tiles meet
-      const grow = sm(clamp01((r - 0.1) / 0.12));
-      const p = clamp01((r - 0.4) / 0.6);
+      const grow = sm(clamp01((r - 0.06) / 0.1));
+      const p = clamp01((r - 0.2) / 0.8);
       const W0 = Math.min(w, h) * (mob ? 0.22 : 0.16) * Math.max(0.001, grow), W1 = Math.max(w, h * 1.4) * 9;
-      const g = clamp01(p / 0.85);
+      const g = clamp01(p / 0.72);
       const e = g * g * (3 - 2 * g);
       const W = W0 * Math.pow(W1 / Math.max(W0, 0.01), e);
       const cx = lerp(cx0, w * 0.5, e), cy = lerp(cy0, h * 0.5, e);
@@ -541,20 +559,22 @@
       f1.setAttribute('points', ptsStr([A, B, D]));
       f2.setAttribute('points', ptsStr([D, B, C]));
       svg.style.opacity = grow * (1 - clamp01((p - 0.06) / 0.2));
-      tint.style.opacity = 1 - clamp01((p - 0.12) / 0.3);
-      img.style.transform = `scale(${lerp(1.35, 1, e)})`;
+      tint.style.opacity = 1 - clamp01((p - 0.04) / 0.22);
+      // the campus rushes towards the viewer as the window opens, so it reads as moving forward
+      img.style.transform = `scale(${lerp(1.7, 1, sm(clamp01(p / 0.8)))})`;
+      img.style.filter = `blur(${((1 - clamp01(p / 0.5)) * 6).toFixed(2)}px)`;
       // the line rises in as the tiles gather, stays sharp, then blurs away as the chevron opens
-      const pin = sm(clamp01((r - 0.08) / 0.14)), pout = clamp01(p / 0.36), pb = clamp01(p / 0.3);
+      const pin = sm(clamp01((r - 0.04) / 0.12)), pout = clamp01(p / 0.24), pb = clamp01(p / 0.22);
       pre.style.opacity = pin * (1 - pout);
       pre.style.filter = `blur(${pb * 10}px)`;
-      pre.style.transform = `translate(${-pb * 60}px,${(1 - pin) * 36}px)`;
-      const ti = clamp01((p - 0.62) / 0.24);
+      pre.style.transform = `translate(${-pb * 60}px,${(1 - pin) * 36}px) scale(${(1 + pb * 0.18).toFixed(3)})`;
+      const ti = clamp01((p - 0.4) / 0.26);
       inner.forEach((el, i) => { const t = clamp01(ti * 1.6 - i * 0.12); el.style.opacity = t; el.style.transform = `translateY(${(1 - t) * 40}px)`; });
       if (ti > 0.4 && !countersRun) { countersRun = true; $$('.cnt2').forEach((el) => { const to = +el.dataset.to, o = { v: 0 }; gsap.to(o, { v: to, duration: 1.6, ease: 'expo.out', onUpdate: () => { el.textContent = fmt(o.v); } }); }); }
     }
     draw(0);
     ScrollTrigger.create({ trigger: stage, start: 'top bottom', end: 'top top', scrub: true, onUpdate: (s) => { entry = s.progress; draw(raw); }, onRefresh: (s) => { entry = s.progress; draw(raw); } });
-    ScrollTrigger.create({ trigger: stage, start: 'top top', end: () => '+=' + Math.round(innerHeight * 3.6), pin: true, scrub: true, onUpdate: (s) => { raw = s.progress; draw(raw); }, onRefresh: (s) => { raw = s.progress; draw(raw); } });
+    ScrollTrigger.create({ trigger: stage, start: 'top top', end: () => '+=' + Math.round(innerHeight * 1.6), pin: true, scrub: true, onUpdate: (s) => { raw = s.progress; draw(raw); }, onRefresh: (s) => { raw = s.progress; draw(raw); } });
     // gentle idle pulse on the small chevron so it invites the scroll
     gsap.fromTo(svg, { scale: 1 }, { scale: 1.04, transformOrigin: '74% 50%', duration: 1.4, repeat: -1, yoyo: true, ease: 'sine.inOut' });
   }

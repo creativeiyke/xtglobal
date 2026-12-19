@@ -503,7 +503,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .chev-hint{display:flex;align-items:center;gap:12px}.chev-hint i{width:1px;height:36px;background:linear-gradient(var(--sky3),transparent);animation:hint 1.8s var(--e) infinite;transform-origin:top}
 @keyframes hint{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 .chev-win{position:absolute;inset:0;z-index:2;clip-path:polygon(72% 50%,72% 50%,72% 50%,72% 50%)}
-.chev-win img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 40%}
+.chev-win img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 40%;will-change:transform,filter}
 .chev-tint{position:absolute;inset:0;background:linear-gradient(135deg,#67ccf4,#1e9bd7 45%,#1b5e9b 70%,#2a2e5c)}
 .chev-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,21,40,.92) 0%,rgba(7,21,40,.7) 45%,rgba(7,21,40,.15) 100%),linear-gradient(0deg,rgba(7,21,40,.7),rgba(7,21,40,0) 50%)}
 .chev-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;gap:24px;padding-top:80px}
@@ -596,3 +596,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .chev-tile span{position:absolute;left:16px;bottom:14px;z-index:1;font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#d3dce8}
 .chev-facets{z-index:4}
 .reduce .chev-tiles{display:none}
+
+/* phones: the floating Vector button steps aside while it would cover the In Focus arrows */
+.dock{transition:transform .4s var(--e),opacity .3s ease}
+.dock.dock-off{opacity:0;transform:translateY(16px) scale(.9);pointer-events:none}
+/* the investor links slide in from the right; keep them from widening the page before they arrive */
+.inv-nav{overflow-x:clip}
+
