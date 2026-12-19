@@ -1,0 +1,107 @@
+/* Print: page 1 is the one-page note; the appendices follow on their own pages. */
+@page{size:A4;margin:10mm 11mm}
+html,body{background:#fff!important}
+body{font-size:7.4pt!important;line-height:1.4}
+.hd,.dh,.dft,.skip,.cursor,.progress,.dock,.pn{display:none!important}
+.sheets{padding:0!important;background:#fff!important}
+.sheets .w{padding:0!important;max-width:none}
+.js .rv{opacity:1!important;transform:none!important}
+.sheet-p{box-shadow:none!important;border-radius:0!important;padding:0!important;max-width:none;margin:0!important}
+.sheet-p+.sheet-p{break-before:page;margin-top:0!important}
+#note{break-inside:avoid}
+.sp-top{padding-bottom:5pt;margin-bottom:8pt;border-bottom-width:1.2pt}
+.sp-top .lab{font-size:6.6pt}
+.sg{gap:7pt 16pt}
+.blk{gap:4pt}
+.bh{padding-top:4pt;gap:7pt}
+.bh i{font-size:6.4pt}
+.bh h2{font-size:11pt}
+.blk p{font-size:7.4pt;line-height:1.42}
+.oneliner{font-size:10.4pt!important;line-height:1.28!important}
+.goals li{padding:2.5pt 0;font-size:7.2pt;gap:7pt;grid-template-columns:16pt minmax(0,.75fr) minmax(0,2fr)}
+.goals li>span:first-child{font-size:6.4pt}
+.refs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ref{padding:5pt 10pt 0 0;gap:3pt}.ref+.ref{padding-left:10pt;border-left:1px solid #d6dbe3;border-top:0}
+.ref .lab{font-size:5.8pt}.ref h3{font-size:9.6pt}
+.ref dl{gap:2pt}.ref dt{font-size:5.6pt}.ref dd{font-size:6.9pt;line-height:1.36}
+.c7{grid-column:span 7!important}.c5{grid-column:span 5!important}
+.dt{font-size:6.8pt;line-height:1.32}
+.dt th{font-size:5.6pt;padding:3pt 6pt 3pt 0}
+.dt td{padding:2.6pt 6pt 2.6pt 0}
+.dt .grp td{padding-top:4pt;font-size:5.6pt}
+.dt-stack thead{display:table-header-group}
+.dt-stack tr{display:table-row}
+.dt-stack td{display:table-cell;border-bottom:1px solid #d6dbe3}
+.dt-stack td[data-l]::before{display:none}
+.dt tr:hover td{background:none}
+.pill{font-size:5.4pt;padding:1pt 4pt;gap:3pt}.pill::before{width:4pt!important;height:4pt!important}
+.ph{width:11pt;height:11pt;font-size:6pt}
+.score b{font-size:9pt}.dots i{width:5pt;height:5pt}.eff{font-size:6.2pt}
+.mu2{font-size:6.6pt}
+.foot-n{font-size:6.2pt!important;line-height:1.35}
+.sp-end{margin-top:7pt;padding-top:5pt;font-size:6.2pt}
+.thumb{width:54pt;height:34pt}
+.sp-title{font-size:18pt}
+.sp-intro{font-size:8pt}
+.asm>li{padding:7pt 0;gap:10pt;grid-template-columns:24pt minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr)}
+.asm .an{font-size:16pt}.asm h3{font-size:10pt}.asm .wh{font-size:6pt}
+.asm dd{font-size:7.4pt}.asm dt{font-size:5.8pt}
+a{color:inherit!important;text-decoration:none}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* tighter one-page fit */
+body{font-size:7pt!important}
+.blk p{font-size:7pt}
+.goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 10pt;border-bottom:0}
+.goals li{display:flex;flex-direction:column;gap:2pt;padding:4pt 0 0;font-size:6.7pt;line-height:1.35}
+.goals li>span:first-child{display:none}
+.goals li b{font-size:7pt}
+.dt{font-size:6.6pt}
+.dt td{padding:2.2pt 6pt 2.2pt 0}
+.dt td:first-child{width:22%}
+.mu2{display:block;font-size:6.2pt;line-height:1.3}
+.sp-top{margin-bottom:6pt}
+.sg{row-gap:6pt}
+#add .mu2{display:none}
+#add .dt td:first-child{width:18%}
+.dt .grp td{padding-top:3pt;padding-bottom:2pt}
+.oneliner{font-size:9.6pt!important}
+.bh h2{font-size:10pt}
+.goals li{font-size:6.5pt}
+/* print reflow: the scored list sits beside the rationale and build sequence */
+#note .sg{grid-auto-flow:row dense}
+#add{grid-column:1 / span 7!important;grid-row:span 2}
+#note section[aria-labelledby="n7"],#note section[aria-labelledby="n8"]{grid-column:8 / span 5!important}
+#add .dt td:first-child{width:26%}
+#add .dt th:nth-child(3),#add .dt td:nth-child(3){display:none}
+#add .foot-n{margin-top:2pt}
+@page{size:A4;margin:8mm 10mm}
+#layer .dt{table-layout:fixed}
+#layer .dt th:nth-child(1){width:17%}#layer .dt th:nth-child(2){width:41%}#layer .dt th:nth-child(3){width:26%}#layer .dt th:nth-child(4){width:5%}#layer .dt th:nth-child(5){width:11%}
+#layer .dt td:first-child{width:auto}
+#layer .dt td{padding-top:1.6pt;padding-bottom:1.6pt}
+.ref dd{font-size:6.6pt}
+.blk p{font-size:6.9pt;line-height:1.38}
+#add .dt td{padding-top:1.8pt;padding-bottom:1.8pt}
+.blk p,.ref dd,.goals li,.dt{line-height:1.3}
+.sg{row-gap:5pt}
+.refs .ref{padding-top:3pt}
+.sp-end{margin-top:5pt}
+#add{grid-column:1 / span 8!important;grid-row:auto}
+#note section[aria-labelledby="n7"]{grid-column:9 / span 4!important}
+#add .dt th:nth-child(3),#add .dt td:nth-child(3){display:table-cell}
+#add .dt td:first-child{width:24%}
+.tw{overflow:visible!important}
+@page{size:A4;margin:7mm 10mm}
+.sg{row-gap:4pt}
+.sp-top{padding-bottom:4pt;margin-bottom:5pt}
+.sp-end{margin-top:3pt;padding-top:3pt}
+.bh{padding-top:3pt}
+#credits .dt td:first-child{width:62pt}
+/* keep page 1 to one sheet */
+#note .dt{font-size:6.3pt;line-height:1.25}
+#note .dt td{padding-top:1.4pt!important;padding-bottom:1.4pt!important}
+#note .dt th{padding-top:2pt;padding-bottom:2pt}
+#note .oneliner{font-size:9pt!important}
+#note .ref dd,#note .blk p,#note .goals li{font-size:6.5pt}
+#note .foot-n{font-size:5.9pt!important}
+#note .ph{width:10pt;height:10pt}

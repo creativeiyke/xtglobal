@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCC-as-a-Service | XTGlobal prototype</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Your offshore capability center, running in six to eight weeks. Choose an Innovation, Operational or Hybrid pod. XTGlobal builds the team, runs the infrastructure and hands you the controls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Outfit:wght@200;300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pack.css">
+<link rel="stylesheet" href="css/gcc.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__xt){document.body.classList.remove('is-loading');var l=document.querySelector('.loader');if(l)l.remove()}},7000)</script>
+</head>
+<body class="is-loading page-gcc">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader-in">
+    <div class="loader-word"><span>Your Capability Center,</span> <span class="mu">Running in Weeks</span></div>
+    <div class="loader-row"><span class="loader-n">W00</span><span class="loader-line"><i></i></span><span class="loader-l">Signature · Seats · Network · Team · Live</span></div>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cursor" aria-hidden="true"><i class="cursor-dot"></i><i class="cursor-ring"><span></span></i></div>
+<div class="peek" aria-hidden="true"><div class="peek-in"></div></div>
+
+<header class="hd" id="hd">
+  <div class="hd-bar">
+    <div class="hd-start"><div class="xp"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xp-p" title="Supporting documents"><span class="xp-g" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="xp-t">Index</span><span class="sr">: supporting documents</span></button><nav class="xp-p" id="xp-p" aria-label="Supporting documents" hidden><div class="xp-h"><span>Supporting Documents</span><span>2 documents</span></div><a href="notes.html"><i>01</i><b>Submission Notes</b><span>References, AI layer, what I would add</span><em aria-hidden="true">→</em></a><a href="design-system.html"><i>02</i><b>Design System</b><span>Blueprint v3 tokens and components</span><em aria-hidden="true">→</em></a><p class="xp-f">Supporting documents for the design contest. Links open in this tab.</p></nav></div><a href="index.html" target="_top" class="hd-logo" aria-label="XTGlobal home"><img src="img/logo-reversed.png" alt="XTGlobal" width="640" height="199"></a></div>
+    <nav class="hd-nav" aria-label="Main">
+      <button type="button" class="tn" data-menu="services" aria-expanded="false">Services <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+      <button type="button" class="tn" data-menu="industries" aria-expanded="false">Industries <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+      <a class="tn on" href="#top" aria-current="page">GCC-as-a-Service</a>
+      <button type="button" class="tn" data-menu="products" aria-expanded="false">Products <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+      <button type="button" class="tn" data-menu="insights" aria-expanded="false">Insights <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+      <button type="button" class="tn" data-menu="investors" aria-expanded="false">Investors <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+      <button type="button" class="tn" data-menu="about" aria-expanded="false">About <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+    </nav>
+    <div class="hd-act">
+      <button type="button" class="ic js-ask" aria-label="Ask Vector, the XTGlobal guide" title="Ask Vector"><svg width="15" height="22" viewBox="0 0 64 100" aria-hidden="true"><path d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="6" stroke-linejoin="round"/><path d="M22 50H64L0 100Z" fill="#c9731f"/></svg></button>
+      <a href="#talk" class="cta mag">Talk to Us <span aria-hidden="true">↗</span></a>
+      <button type="button" class="ic burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+  <div class="mega" role="region" aria-label="Menu" hidden>
+    <div class="mega-in"><div class="mega-cols"></div><div class="mega-foot"></div></div>
+  </div>
+</header>
+
+<div class="mnav" hidden>
+  <div class="mnav-in"></div>
+</div>
+
+<!-- section rail: where am I on a long page -->
+<nav class="rail" aria-label="On this page">
+  <a href="#top" data-s="top"><span>Overview</span></a>
+  <a href="#campus" data-s="campus"><span>The campus</span></a>
+  <a href="#pods" data-s="pods"><span>Pod models</span></a>
+  <a href="#configure" data-s="configure"><span>Configure</span></a>
+  <a href="#controls" data-s="controls"><span>Your controls</span></a>
+  <a href="#scope" data-s="scope"><span>Scope</span></a>
+  <a href="#visit" data-s="visit"><span>Campuses</span></a>
+  <a href="#faq" data-s="faq"><span>Questions</span></a>
+</nav>
+
+<main id="main">
+
+<!-- 1. Hero -->
+<section id="top" class="ink hero gh" aria-labelledby="h1">
+  <div class="hero-media" aria-hidden="true"><img src="img/gcc-hero.jpg" alt=""></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="w hero-in">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="index.html" target="_top">Home</a><span aria-hidden="true">/</span><a href="index.html" target="_top">Services</a><span aria-hidden="true">/</span><span aria-current="page">GCC-as-a-Service</span></nav>
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="lab hero-lab" style="color:#67ccf4">Flagship Service · Global Capability Center</div>
+        <h1 id="h1" class="hero-h gh-h"><span class="hx">Your Offshore</span> <span class="hx">Capability Center,</span> <span class="hx hl2">Running in Six</span> <span class="hx hl2">to Eight Weeks</span></h1>
+        <p class="hero-p">Choose an Innovation, Operational, or Hybrid pod. We build the team, run the infrastructure, and hand you the controls.</p>
+        <div class="hero-cta">
+          <a href="#configure" class="btn bs mag">Configure Your Pod <span aria-hidden="true">→</span></a>
+          <a href="#campus" class="tl" style="color:#fff"><span>Tour the Campus</span> <b aria-hidden="true">↓</b></a>
+        </div>
+      </div>
+      <aside class="hcard v3 clock" aria-label="Launch plan, week by week" aria-roledescription="carousel">
+        <div class="hcard-top"><span class="lab">From Signature to Live</span><div class="hcard-nav"><button type="button" class="ck-pv" aria-label="Previous week"><span aria-hidden="true">←</span></button><button type="button" class="ck-nx" aria-label="Next week"><span aria-hidden="true">→</span></button></div></div>
+        <div class="ck-face" aria-live="polite">
+          <div class="ck-big"><span class="ck-w">W</span><span class="ck-n">01</span><span class="ck-of">/ 08</span></div>
+          <div class="ck-stage hs-k">Discovery</div>
+          <h3 class="ck-h">Pod Design</h3>
+          <p class="ck-p">We agree roles, seats, controls and service levels with you, line by line.</p>
+        </div>
+        <div class="ck-segs" role="group" aria-label="Weeks"></div>
+        <div class="hs-badge"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5"/><circle cx="20" cy="20" r="14" stroke-dasharray="2 3"/><path d="m14 20.5 4 4 8-9"/></svg><div><b>Indicative plan, 25-person pod</b><span>Shape your own in the configurator below</span></div></div>
+      </aside>
+    </div>
+    <h2 class="sr">GCC-as-a-Service at a Glance</h2>
+    <div class="stats">
+      <div class="stat"><div class="stat-n" aria-hidden="true"><span class="cnt" data-to="6">0</span>–<span class="cnt" data-to="8">0</span><em>wks</em></div><div class="stat-l">From signature to a live team</div><span class="sr">6 to 8 weeks from signature to a live team</span></div>
+      <div class="stat"><div class="stat-n" aria-hidden="true"><span class="cnt" data-to="10">0</span><em>seats</em></div><div class="stat-l">The smallest pod we start</div><span class="sr">Pods start from 10 seats</span></div>
+      <div class="stat"><div class="stat-n" aria-hidden="true"><span class="cnt" data-to="200">0</span><em>K+</em></div><div class="stat-l">Square feet of campus we own</div><span class="sr">200,000+ square feet of owned campus</span></div>
+      <div class="stat"><div class="stat-n" aria-hidden="true"><span class="cnt" data-to="6000">0</span><em>+</em></div><div class="stat-l">Seats across two Indian campuses</div><span class="sr">6,000+ seats</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Scroll-lit statement -->
+<section class="paper why-g" aria-label="Why it is fast">
+  <div class="pin-stm">
+    <div class="w stm-in">
+      <div class="lab" style="margin-bottom:36px">Why six to eight weeks is possible</div>
+      <p class="stm stm-p">Most capability centers spend a year on <span class="k">leases, fit-out</span> and <span class="k">audits</span> before the first ticket is closed. Ours start on <span class="k">ground we already own</span>, with the network, security and support already running. <span class="k">Your team</span> is the only thing left to build.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Sticky campus story -->
+<section id="campus" class="ink story-sec" aria-labelledby="camph">
+  <div class="w story-head">
+    <div class="lab" style="color:#67ccf4">Visakhapatnam Campus · How Your Center Comes Together</div>
+    <h2 id="camph" class="h2 split">One Campus, <br><span class="mu">Walls Between Every Client</span></h2>
+    <p class="lead">Scroll and watch your center assemble. Every point on the plan is one promise we make about how your pod is kept separate, staffed and supported.</p>
+  </div>
+  <div class="w story">
+    <ol class="story-steps">
+      <li class="sstep" data-i="0"><span class="lab">01 · The ground</span><h3>A Campus We Own, <span class="mu">Not Rent</span></h3><p>Your pod sits in our own building in the APIIC IT/ITES SEZ at Madhurawada, Visakhapatnam. No landlord in the critical path, so we can allocate space the week you sign.</p><dl class="sstat"><div><dt>Built-up area</dt><dd>200,000+ sq ft</dd></div><div><dt>Seats</dt><dd>6,000+</dd></div></dl></li>
+      <li class="sstep" data-i="1"><span class="lab">02 · Your room</span><h3>A Suite That Is <span class="mu">Only Yours</span></h3><p>A dedicated, secured room with badge access for your team alone. Other clients work behind their own walls, and nobody walks through yours.</p></li>
+      <li class="sstep" data-i="2"><span class="lab">03 · Your network</span><h3>A Network Nobody <span class="mu">Shares</span></h3><p>Each client gets its own network segment and its own encrypted connection back to your environment. No shared switches, no shared traffic.</p></li>
+      <li class="sstep" data-i="3"><span class="lab">04 · Your team</span><h3>Your People, <span class="mu">Seat by Seat</span></h3><p>We hire to your role mix, with your interviewers on every panel. Seats fill as people join, and the pod lead reports to you, not to a delivery pyramid.</p></li>
+      <li class="sstep" data-i="4"><span class="lab">05 · Support layers</span><h3>Support Layers <span class="mu">Around You</span></h3><p>Facilities, security operations, IT helpdesk, HR and payroll, and compliance are assigned to your pod, so your incidents never queue behind someone else's.</p></li>
+      <li class="sstep" data-i="5"><span class="lab">06 · Your controls</span><h3>The Controls <span class="mu">Stay With You</span></h3><p>Access, code and intellectual property, and governance belong to you from day one. When you are ready, the whole center can transfer to you.</p><a href="#controls" class="tl" style="color:#67ccf4;margin-top:8px"><span>See how the handover works</span> <b aria-hidden="true">→</b></a></li>
+    </ol>
+    <figure class="story-fig" aria-label="Diagram of your pod on the Visakhapatnam campus">
+      <div class="fig-frame">
+        <div class="fig-top"><span class="lab">Visakhapatnam campus · Floor plan</span><span class="lab fig-step"><b>01</b> / 06</span></div>
+        <svg class="plan" viewBox="36 64 944 596" role="img" aria-labelledby="plan-t plan-d">
+          <title id="plan-t">Your pod on the campus</title>
+          <desc id="plan-d">A floor plan: your secured suite, separate from four other client suites, with its own network to your headquarters, 25 seats, five dedicated support layers, and control lines back to you.</desc>
+          <defs>
+            <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="rgba(143,166,194,.18)"/></pattern>
+            <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="rgba(143,166,194,.18)" stroke-width="2"/></pattern>
+            <linearGradient id="yours" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e9bd7" stop-opacity=".28"/><stop offset="1" stop-color="#1e9bd7" stop-opacity=".08"/></linearGradient>
+          </defs>
+          <rect width="1000" height="700" fill="url(#dots)"/>
+          <!-- ch1 campus -->
+          <g class="c1">
+            <rect class="dr" x="60" y="110" width="700" height="540" rx="10" fill="none" stroke="#8fa6c2" stroke-width="1.5"/>
+            <text class="t-l" x="80" y="136">APIIC IT/ITES SEZ · MADHURAWADA</text>
+            <text class="t-s" x="470" y="136">PLOT 19, HILL 3, VISAKHAPATNAM</text>
+            <g class="compass" transform="translate(736 626)"><circle r="16" fill="none" stroke="#8fa6c2" stroke-width="1"/><path d="M0-11 4 4 0 1-4 4Z" fill="#8fa6c2"/><text class="t-s" y="-22" text-anchor="middle">N</text></g>
+          </g>
+          <!-- ch2 rooms -->
+          <g class="c2">
+            <rect class="others" x="470" y="170" width="120" height="110" rx="4" fill="url(#hatch)" stroke="rgba(143,166,194,.45)"/>
+            <rect class="others" x="610" y="170" width="120" height="110" rx="4" fill="url(#hatch)" stroke="rgba(143,166,194,.45)"/>
+            <rect class="others" x="470" y="300" width="120" height="110" rx="4" fill="url(#hatch)" stroke="rgba(143,166,194,.45)"/>
+            <rect class="others" x="610" y="300" width="120" height="110" rx="4" fill="url(#hatch)" stroke="rgba(143,166,194,.45)"/>
+            <text class="t-s others-t" x="482" y="192">CLIENT B</text><text class="t-s others-t" x="622" y="192">CLIENT C</text><text class="t-s others-t" x="482" y="322">CLIENT D</text><text class="t-s others-t" x="622" y="322">CLIENT E</text>
+            <rect class="suite-fill" x="90" y="170" width="350" height="240" rx="6" fill="url(#yours)"/>
+            <path class="dr suite-wall" d="M200 170H96a6 6 0 0 0-6 6v228a6 6 0 0 0 6 6h338a6 6 0 0 0 6-6V176a6 6 0 0 0-6-6H240" fill="none" stroke="#67ccf4" stroke-width="3"/>
+            <g class="door"><path d="M200 170a40 40 0 0 0 40 0" fill="none" stroke="#67ccf4" stroke-width="1" stroke-dasharray="3 3"/><rect x="244" y="156" width="12" height="18" rx="2" fill="#071528" stroke="#67ccf4"/><circle class="badge-led" cx="250" cy="162" r="2.4" fill="#67ccf4"/></g>
+            <text class="t-y" x="108" y="198">YOUR POD</text>
+            <text class="t-s door-t" x="262" y="160">BADGE ACCESS</text>
+          </g>
+          <!-- ch3 network -->
+          <g class="c3">
+            <path class="dr net-other" d="M730 355H800V470" fill="none" stroke="rgba(143,166,194,.5)" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <path class="dr net-other" d="M730 225H780V470" fill="none" stroke="rgba(143,166,194,.5)" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <rect x="770" y="470" width="60" height="26" rx="4" fill="#0b1f3a" stroke="rgba(143,166,194,.6)"/><text class="t-s" x="800" y="487" text-anchor="middle">OTHERS</text>
+            <path class="dr net-yours" d="M440 250H455V95H860V140" fill="none" stroke="#67ccf4" stroke-width="2.5"/>
+            <path class="net-flow" d="M440 250H455V95H860V140" fill="none" stroke="#f3f1eb" stroke-width="2.5" stroke-dasharray="6 30"/>
+            <g class="sw" transform="translate(455 95)"><rect x="-26" y="-14" width="52" height="28" rx="4" fill="#071528" stroke="#67ccf4" stroke-width="1.5"/><text class="t-y" y="4" text-anchor="middle" style="font-size:10px">VLAN</text></g>
+            <g class="hq" transform="translate(860 170)"><rect x="-80" y="-30" width="160" height="60" rx="8" fill="#0b1f3a" stroke="#67ccf4" stroke-width="2"/><text class="t-y" y="-4" text-anchor="middle">YOUR HQ</text><text class="t-s" y="16" text-anchor="middle">ENCRYPTED LINK</text></g>
+            <text class="t-s" x="490" y="84">DEDICATED SEGMENT, NO SHARED SWITCHES</text>
+          </g>
+          <!-- ch4 seats (desks are generated by script) -->
+          <g class="c4"><g class="desks"></g><text class="t-y seat-n" x="420" y="398" text-anchor="end">0 SEATS</text></g>
+          <!-- ch5 support layers -->
+          <g class="c5">
+            <g class="layers"></g>
+          </g>
+          <!-- ch6 controls -->
+          <g class="c6">
+            <rect class="dr ctl" x="78" y="164" width="374" height="446" rx="10" fill="none" stroke="#67ccf4" stroke-width="1.5" stroke-dasharray="6 6"/>
+            <path class="dr ctl" d="M860 200V425H452" fill="none" stroke="#67ccf4" stroke-width="2.5"/>
+            <g class="chip" transform="translate(860 255)"><rect x="-58" y="-15" width="116" height="30" rx="15" fill="#1e9bd7"/><text class="t-k" text-anchor="middle" y="5">ACCESS</text></g>
+            <g class="chip" transform="translate(860 310)"><rect x="-58" y="-15" width="116" height="30" rx="15" fill="#1e9bd7"/><text class="t-k" text-anchor="middle" y="5">CODE AND IP</text></g>
+            <g class="chip" transform="translate(860 365)"><rect x="-58" y="-15" width="116" height="30" rx="15" fill="#1e9bd7"/><text class="t-k" text-anchor="middle" y="5">GOVERNANCE</text></g>
+            <text class="t-y yours-t" x="90" y="632">YOUR CENTER · YOURS FROM DAY ONE · TRANSFERABLE AS ONE UNIT</text>
+          </g>
+          <!-- hotspots -->
+          <g class="hots">
+            <g class="hot" data-i="0" transform="translate(60 110)" tabindex="0" role="button" aria-label="Point 1, the campus"><circle r="15"/><text y="5" text-anchor="middle">1</text></g>
+            <g class="hot" data-i="1" transform="translate(300 197)" tabindex="0" role="button" aria-label="Point 2, your room"><circle r="15"/><text y="5" text-anchor="middle">2</text></g>
+            <g class="hot" data-i="2" transform="translate(834 95)" tabindex="0" role="button" aria-label="Point 3, your network"><circle r="15"/><text y="5" text-anchor="middle">3</text></g>
+            <g class="hot" data-i="3" transform="translate(420 197)" tabindex="0" role="button" aria-label="Point 4, your team"><circle r="15"/><text y="5" text-anchor="middle">4</text></g>
+            <g class="hot" data-i="4" transform="translate(455 515)" tabindex="0" role="button" aria-label="Point 5, support layers"><circle r="15"/><text y="5" text-anchor="middle">5</text></g>
+            <g class="hot" data-i="5" transform="translate(955 310)" tabindex="0" role="button" aria-label="Point 6, your controls"><circle r="15"/><text y="5" text-anchor="middle">6</text></g>
+          </g>
+        </svg>
+        <div class="fig-foot"><div class="fig-bar"><i></i></div><span class="note">Layout is indicative. Tap a numbered point to jump to it.</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- 4. Pod models -->
+<section id="pods" class="paper ch" aria-labelledby="podh">
+  <div class="w">
+    <div class="sh">
+      <div><div class="lab" style="margin-bottom:20px">Three Pod Models</div><h2 id="podh" class="h2 split">Pick the Shape <br><span class="mu">of Your Team</span></h2></div>
+      <p class="lead">Each pod is a dedicated team for one client. What changes is the work it does, the mix of people in it, and how the hours fall.</p>
+    </div>
+    <div class="pz">
+      <div class="pz-tabs" role="tablist" aria-label="Pod model"></div>
+      <div class="pz-body">
+        <div class="pz-grid-wrap">
+          <div class="pz-grid-h"><span class="lab">A 60-person pod, seat by seat</span><span class="lab pz-shift"></span></div>
+          <div class="pz-grid" aria-hidden="true"></div>
+          <div class="pz-legend"></div>
+        </div>
+        <dl class="pz-rows" aria-live="polite"></dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Configurator and engagement builder -->
+<section id="configure" class="ink2 ch cfg-sec" aria-labelledby="cfgh">
+  <div class="w">
+    <div class="sh">
+      <div><div class="lab" style="color:#67ccf4;margin-bottom:20px">Interactive Module · Pod Configurator</div><h2 id="cfgh" class="h2 split">Shape Your Pod, <br><span class="mu">See the Plan</span></h2></div>
+      <p class="lead">Four choices give you an indicative timeline, a team shape and the hours your pod covers. Take the result away as a one-page plan.</p>
+    </div>
+    <div class="cfg">
+      <form class="cfg-in" aria-label="Pod choices" onsubmit="return false">
+        <fieldset><legend class="lab">01 · Pod model</legend><div class="seg seg-pod"></div></fieldset>
+        <fieldset>
+          <legend class="lab">02 · Team size</legend>
+          <div class="size-row"><output class="size-n" for="size">25</output><span class="size-u">people at full strength</span></div>
+          <input type="range" id="size" class="rng" min="10" max="120" step="5" value="25" aria-label="Team size, people">
+          <div class="presets"></div>
+        </fieldset>
+        <fieldset><legend class="lab">03 · Delivery location</legend><div class="seg seg-loc"></div></fieldset>
+        <fieldset><legend class="lab">04 · Controls</legend><div class="seg seg-reg"></div></fieldset>
+      </form>
+      <div class="cfg-out">
+        <div class="vx"><svg class="vmark" width="22" height="34" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg><p class="vx-t" aria-live="polite"></p></div>
+        <div class="go">
+          <div class="go-n"><span class="go-w">6</span><em>weeks</em></div>
+          <div class="go-s"><div class="go-l">to go live</div><div class="go-d"></div></div>
+        </div>
+        <div class="gantt" aria-label="Launch plan"></div>
+        <div class="shape"><div class="lab">Team shape</div><div class="shape-bar"></div><div class="shape-key"></div></div>
+        <div class="cover"><div class="lab cover-h"><span>Hours covered</span><span class="cover-tz"></span></div><div class="cover-rows"></div><div class="axis lab"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div></div>
+        <div class="cfg-cta">
+          <button type="button" class="btn bs mag js-build">Build My One-Page Plan <span aria-hidden="true">→</span></button>
+          <button type="button" class="tl js-copy" style="color:#fff"><span>Copy this plan</span> <b aria-hidden="true">⧉</b></button>
+        </div>
+        <p class="note">Indicative prototype logic. Timings, team mixes and shift patterns are design assumptions for <span class="nb">XTGlobal</span> to confirm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Build, operate, transfer -->
+<section id="controls" class="ink bot" aria-labelledby="both">
+  <div class="bot-pin">
+    <div class="bot-media" aria-hidden="true"><img src="img/glass.jpg" alt=""></div>
+    <div class="bot-shade" aria-hidden="true"></div>
+    <div class="w bot-in">
+      <div class="bot-l">
+        <div class="lab" style="color:#67ccf4">Build · Operate · Transfer</div>
+        <h2 id="both" class="h2">We Hand You the Controls <span class="mu">on Your Clock</span></h2>
+        <div class="bot-phases" role="tablist" aria-label="Engagement phase">
+          <button type="button" role="tab" data-p="0" aria-selected="true"><b>Build</b><span>Weeks 1 to 8</span></button>
+          <button type="button" role="tab" data-p="1" aria-selected="false"><b>Operate</b><span>From go-live</span></button>
+          <button type="button" role="tab" data-p="2" aria-selected="false"><b>Transfer</b><span>When you choose</span></button>
+        </div>
+        <p class="bot-say" aria-live="polite"></p>
+      </div>
+      <div class="bot-r">
+        <div class="bot-key lab"><span><i class="k-x"></i>Run by <span class="nb">XTGlobal</span></span><span><i class="k-y"></i>Owned by you</span></div>
+        <div class="bot-rows"></div>
+        <p class="note">Indicative split. Also available: Assisted, Joint Venture and Virtual GCC ownership models.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Scope -->
+<section id="scope" class="paper ch" aria-labelledby="scoh">
+  <div class="w">
+    <div class="sh">
+      <div><div class="lab" style="margin-bottom:20px">What a Center Can Run</div><h2 id="scoh" class="h2 split">From Code to Claims, <br><span class="mu">One Dedicated Team</span></h2></div>
+      <p class="lead">Pods are not only for engineering. These are the kinds of work our clients run from their centers today.</p>
+    </div>
+    <div class="scope" role="list"></div>
+  </div>
+</section>
+
+<!-- 8. Campuses and posture -->
+<section id="visit" class="ink ch" aria-labelledby="vish">
+  <div class="w">
+    <div class="sh">
+      <div><div class="lab" style="color:#67ccf4;margin-bottom:20px">Delivery on Ground We Own</div><h2 id="vish" class="h2 split">Two Campuses. <br><span class="mu">Come and Walk the Floor.</span></h2></div>
+      <p class="lead">Visit before you sign. We will show you the room your pod would use, the network rack it would run on, and the people who would support it.</p>
+    </div>
+    <div class="camps">
+      <article class="camp">
+        <div class="camp-img"><img src="img/vizag.jpg" alt="The Visakhapatnam coastline with the city and hills behind" loading="lazy"></div>
+        <div class="camp-t">
+          <div class="lab">Primary production hub</div>
+          <h3>Visakhapatnam</h3>
+          <p>Plot 19, Hill 3, APIIC IT/ITES SEZ, Madhurawada, Visakhapatnam 530045</p>
+          <ul class="camp-f"><li>Ready-built client suites</li><li>Special Economic Zone campus</li><li>Where most new pods launch</li></ul>
+          <div class="lab camp-c" data-tz="Asia/Kolkata"></div>
+        </div>
+      </article>
+      <article class="camp">
+        <div class="camp-img"><img src="img/hyderabad.jpg" alt="Office towers lit at night in HITEC City, Hyderabad" loading="lazy"></div>
+        <div class="camp-t">
+          <div class="lab">Secondary site and failover</div>
+          <h3>Hyderabad</h3>
+          <p>Tower A, Ramky Selenium, Financial District, Nanakramguda, Hyderabad 500032</p>
+          <ul class="camp-f"><li>Deep market for specialist hires</li><li>Continuity if one site is disrupted</li><li>Split pods across both sites</li></ul>
+          <div class="lab camp-c" data-tz="Asia/Kolkata"></div>
+        </div>
+      </article>
+    </div>
+    <div class="post">
+      <div class="post-h"><h3>Security Posture, <span class="mu">Audited</span></h3><p>The controls behind your pod are the ones we are audited against.</p></div>
+      <div class="post-list">
+        <div class="pr"><b>ISO 27001</b><span>Information security management, audited</span></div>
+        <div class="pr"><b>SSAE 18</b><span>Independent SOC reporting on service controls</span></div>
+        <div class="pr"><b>HIPAA</b><span>Teams set up to handle protected health information</span></div>
+        <div class="pr"><b>CMMI DEV/ML3</b><span>A defined, measured way of building software</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section id="faq" class="paper ch" aria-labelledby="faqh">
+  <div class="w faq-g">
+    <div class="faq-s">
+      <div class="lab">Questions Evaluators Ask</div>
+      <h2 id="faqh" class="h2 split">Straight Answers, <br><span class="mu">Before the Call</span></h2>
+      <p class="lead">Or ask Vector, which answers from our own pages and shows you its sources.</p>
+      <button type="button" class="btn bn mag js-ask" style="align-self:flex-start">Ask Vector <span aria-hidden="true">→</span></button>
+    </div>
+    <div class="faq"></div>
+  </div>
+</section>
+
+<!-- 10. CTA -->
+<section id="talk" class="talk" aria-labelledby="talkh">
+  <div class="w talk-in">
+    <div>
+      <div class="lab" style="color:#cfe2f5">Next step</div>
+      <h2 id="talkh" class="h2 split">Talk to a GCC Lead <span class="mu">This Week</span></h2>
+      <p class="lead">A 30-minute call with someone who has stood up capability centers, not a sales script. Bring your configurator plan and we start from your numbers.</p>
+    </div>
+    <div class="talk-a">
+      <a href="https://xtglobal.com/contact-us/" target="_blank" rel="noopener" class="btn bw mag">Book a Discovery Call <span aria-hidden="true">↗</span></a>
+      <a href="https://xtglobal.com/contact-us/" target="_blank" rel="noopener" class="tl" style="color:#fff"><span>Plan a facility visit</span> <b aria-hidden="true">→</b></a>
+      <a href="tel:+19727551800" class="tl" style="color:#fff"><span>+1 972.755.1800</span> <b aria-hidden="true">→</b></a>
+    </div>
+    <div class="cal" aria-live="polite">
+      <div class="lab">If you sign this week</div>
+      <div class="cal-row"><div><span class="lab">Week one starts</span><b class="cal-a"></b></div><div class="cal-line" aria-hidden="true"><i></i></div><div><span class="lab">Your pod goes live</span><b class="cal-b"></b></div></div>
+      <p class="cal-n"></p>
+    </div>
+  </div>
+</section>
+
+<!-- Closing band -->
+<section class="paper outro" aria-label="Start a conversation">
+  <a href="#talk" class="outro-a" data-cursor="Talk">
+    <span class="outro-mq" aria-hidden="true"><span>Let us build your center&nbsp;·&nbsp;Let us build your center&nbsp;·&nbsp;</span><span>Let us build your center&nbsp;·&nbsp;Let us build your center&nbsp;·&nbsp;</span></span>
+    <span class="sr">Talk to us</span>
+  </a>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div class="ft-brand">
+      <img src="img/logo-tagline.png" alt="XTGlobal, Technology Meets Vision" width="640" height="199">
+      <p>Plano, Texas · Hyderabad · Visakhapatnam<br>+1 972.755.1800 · info@xtglobal.com</p>
+    </div>
+    <nav aria-label="Services"><div class="fh">Services</div><a href="#top">GCC-as-a-Service</a><a href="https://xtglobal.com/hybrid-managed-it-services/" target="_blank" rel="noopener">Managed IT Services</a><a href="https://xtglobal.com/enterprise-ai-solutions/" target="_blank" rel="noopener">Data and Applied AI</a><a href="https://xtglobal.com/on-demand-talent-solutions/" target="_blank" rel="noopener">On-Demand Talent</a></nav>
+    <nav aria-label="Company"><div class="fh">Company</div><a href="https://xtglobal.com/our-story/" target="_blank" rel="noopener">Our Story</a><a href="https://xtglobal.com/leadership/" target="_blank" rel="noopener">Leadership</a><a href="https://xtglobal.com/careers/" target="_blank" rel="noopener">Careers</a><a href="index.html" target="_top">Investors</a></nav>
+    <nav aria-label="Policies"><div class="fh">Policies</div><a href="https://xtglobal.com/privacy-security/" target="_blank" rel="noopener">Privacy and Security</a><a href="https://xtglobal.com/privacy-security/" target="_blank" rel="noopener">Cookie Policy</a><a href="https://xtglobal.com/contact-us/" target="_blank" rel="noopener">Accessibility Statement</a><a href="https://www.linkedin.com/company/xtglobal" target="_blank" rel="noopener">LinkedIn</a></nav>
+  </div>
+  <div class="ft-b">
+    <span>© 2026 <span class="nb">XTGlobal</span>. All rights reserved.</span>
+    <button type="button" class="tl js-top"><span>Back to top</span> <b aria-hidden="true">↑</b></button>
+    <span>Designed for WCAG 2.2 AA</span>
+  </div>
+</footer>
+
+<!-- One-page plan (engagement builder) -->
+<div class="sheet-wrap" role="dialog" aria-modal="true" aria-labelledby="sheet-h" hidden>
+  <div class="sheet-bg"></div>
+  <div class="sheet-scroll">
+    <div class="sheet-box">
+      <button type="button" class="pn-x sheet-x" aria-label="Close plan"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg></button>
+      <article class="sheet" id="sheet">
+        <header class="sh-top"><img src="img/logo-tagline.png" alt="XTGlobal" width="640" height="199"><div class="lab">GCC-as-a-Service · One-page plan</div></header>
+        <h2 id="sheet-h" class="sh-h"></h2>
+        <p class="sh-sub"></p>
+        <div class="sh-grid"></div>
+        <div class="sh-gantt"></div>
+        <div class="sh-foot"><span>Prepared <span class="sh-date"></span></span><span>Plano, Texas · Hyderabad · Visakhapatnam · +1 972.755.1800</span></div>
+      </article>
+      <form class="sheet-form" novalidate>
+        <div class="lab">Send it to your inbox and book the call</div>
+        <div class="frow">
+          <div class="fld"><input id="s-name" type="text" autocomplete="name" placeholder=" " required><label for="s-name">Full name</label></div>
+          <div class="fld"><input id="s-email" type="email" autocomplete="email" placeholder=" " required><label for="s-email">Work email</label></div>
+        </div>
+        <p class="ferr" role="alert"></p>
+        <div class="sheet-acts">
+          <button type="submit" class="btn bs">Send My Plan <span aria-hidden="true">→</span></button>
+          <button type="button" class="tl js-print"><span>Copy the plan as text</span> <b aria-hidden="true">⧉</b></button>
+        </div>
+        <p class="note">Prototype only. Nothing is sent.</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Vector assistant -->
+<button type="button" class="dock js-ask" aria-label="Ask Vector, the XTGlobal assistant" aria-expanded="false">
+  <svg class="vmark" width="26" height="40" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg>
+</button>
+<div class="pn" role="dialog" aria-label="Vector assistant" hidden>
+  <div class="pn-h">
+    <div class="pn-t"><svg class="vmark" width="22" height="34" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg><div><b>Vector</b><span>Answers from xtglobal.com, with sources</span></div></div>
+    <button type="button" class="pn-x" aria-label="Close assistant"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg></button>
+  </div>
+  <div class="pn-b" aria-live="polite"></div>
+</div>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/gcc.js"></script>
+<script src="js/core.js"></script>
+<script src="js/pack.js"></script>
+</body>
+</html>

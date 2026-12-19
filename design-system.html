@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blueprint v3 · XTGlobal Design System</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Blueprint v3, the XTGlobal design system: principles, colour, type, layout, motion and live components for the homepage and the GCC-as-a-Service template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Outfit:wght@200;300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/gcc.css">
+<link rel="stylesheet" href="css/pack.css">
+<link rel="stylesheet" href="css/docs.css">
+<link rel="stylesheet" href="css/ds.css">
+<script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
+</head>
+<body class="xdoc">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hd solid" id="hd">
+  <div class="hd-bar">
+    <div class="hd-start">
+      <div class="xp"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xp-p" title="Supporting documents"><span class="xp-g" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="xp-t">Index</span><span class="sr">: supporting documents</span></button><nav class="xp-p" id="xp-p" aria-label="Supporting documents" hidden><div class="xp-h"><span>Supporting Documents</span><span>2 documents</span></div><a href="notes.html"><i>01</i><b>Submission Notes</b><span>References, AI layer, what I would add</span><em aria-hidden="true">→</em></a><a href="design-system.html" aria-current="page"><i>02</i><b>Design System</b><span>Blueprint v3 tokens and components</span><em aria-hidden="true">→</em></a><p class="xp-f">Supporting documents for the design contest. Links open in this tab.</p></nav></div>
+      <a href="index.html" class="hd-logo" aria-label="XTGlobal homepage prototype"><img src="img/logo-reversed.png" alt="XTGlobal" width="640" height="199"></a>
+    </div>
+    <nav class="hd-nav" aria-label="On this page">
+      <a class="tn" href="#principles">Principles</a>
+      <a class="tn" href="#colour">Colour</a>
+      <a class="tn" href="#type">Type</a>
+      <a class="tn" href="#layout">Layout</a>
+      <a class="tn" href="#motion">Motion</a>
+      <a class="tn" href="#components">Components</a>
+      <a class="tn" href="#gcc-kit">GCC Kit</a>
+    </nav>
+    <div class="hd-act">
+      <a href="index.html" class="cta">View the Prototype <b aria-hidden="true">→</b></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- title -->
+<section class="ink dh" aria-labelledby="h1">
+  <div class="dh-grid" aria-hidden="true"></div>
+  <div class="w dh-in">
+    <div>
+      <div class="lab rv" style="color:#67ccf4">XTGlobal · Design System</div>
+      <h1 id="h1" class="rv">Blueprint v3, <span class="mu">Built From the Live Pages</span></h1>
+      <p class="lead rv">The rules behind the homepage and the GCC-as-a-Service template. Every component below is rendered with the same stylesheet the prototype uses, so what you see here is what ships.</p>
+      <div class="dh-acts rv">
+        <a href="#components" class="btn bs mag">Jump to Components <span aria-hidden="true">↓</span></a>
+        <a href="gcc.html" class="tl" style="color:#fff"><span>See the GCC template</span> <b aria-hidden="true">→</b></a>
+      </div>
+    </div>
+    <dl class="dh-meta rv">
+      <div><dt>Version</dt><dd>v3 · 18 December 2026</dd></div>
+      <div><dt>Replaces</dt><dd>v2 of 15 December, which matched the first homepage</dd></div>
+      <div><dt>Covers</dt><dd><a href="index.html">Homepage v3</a> · <a href="gcc.html">GCC-as-a-Service</a></dd></div>
+      <div><dt>Built for</dt><dd>A custom WordPress block theme. Tokens map to theme.json.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 00 what changed -->
+<section class="paper dsec" id="changes" aria-labelledby="chg-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab"><span class="ds-n">00</span>Since v2</div><h2 id="chg-h" class="h2">What Changed <span class="mu">in v3</span></h2></div>
+      <p class="lead">v2 described a homepage that has since grown a hero card, a bridge chapter and a full interior template. v3 catches the system up with all of it.</p>
+    </div>
+    <div class="chg">
+      <div class="chg-c rv"><h3>Added <span>5</span></h3><ul>
+        <li><b>In Focus card.</b> A white proof panel beside the hero headline: three items, seal badge, arrows, progress bars.</li>
+        <li><b>Bridge chapter.</b> “Run from Plano”, where industry photos fold into the chevron and open onto the campus.</li>
+        <li><b>Light result card.</b> The middle of the three stacked results turns white to break the rhythm.</li>
+        <li><b>The GCC kit.</b> Week clock, campus floor plan with hotspots, pod tabs and team grid, configurator controls, Vector narration, Gantt, hours bars, Build · Operate · Transfer bars, scope list, FAQ, section rail, launch calendar, one-page plan and toast.</li>
+        <li><b>Contest index.</b> A small switcher before the logo that opens the submission notes and this design system. Removed for the live site.</li>
+      </ul></div>
+      <div class="chg-c rv"><h3>Changed <span>6</span></h3><ul>
+        <li><b>Header.</b> Transparent over the hero, solid ink after 160px, and it never hides on scroll.</li>
+        <li><b>Chevron rule.</b> Still never a static motif. It may move once, in the bridge chapter, where it explains the owned campuses.</li>
+        <li><b>Card rule.</b> Lines first; cards only hold proof, photos or a working tool.</li>
+        <li><b>Colour.</b> sky-700 becomes a ground for the closing call to action, with a white button. Role tints added for team data.</li>
+        <li><b>Contrast.</b> Week-card labels moved from #8a99ad to navy-500 and slate-400 to pass AA.</li>
+        <li><b>Links between pages.</b> Same tab, always landing at the top of the next page.</li>
+      </ul></div>
+      <div class="chg-c rm rv"><h3>Retired <span>3</span></h3><ul>
+        <li><b>Floating pill header.</b> Replaced by the full-width bar in v2; now gone from the guide too.</li>
+        <li><b>Pill chips for questions.</b> Vector’s suggestions are plain text rows with an arrow.</li>
+        <li><b>Hide-on-scroll header.</b> The menu stays in reach on long pages.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 principles -->
+<section class="ink dsec" id="principles" aria-labelledby="pr-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab" style="color:#67ccf4"><span class="ds-n">01</span>Principles</div><h2 id="pr-h" class="h2">Eight Rules <span class="mu">Every Page Follows</span></h2></div>
+      <p class="lead">An institutional firm that has decided to look the part: annual-report calm, with motion only where it explains something.</p>
+    </div>
+    <div class="prs">
+      <div class="pr-c rv"><i>01</i><h3>Chapters, Not Sections</h3><p>Ink and paper chapters alternate down the page, about 192px apart, each opened by a mono label and a two-part headline.</p></div>
+      <div class="pr-c rv"><i>02</i><h3>Light Type Carries Authority</h3><p>Outfit 300 at large sizes. A quieter second clause qualifies the first, so one line carries the claim and its proof.</p></div>
+      <div class="pr-c rv"><i>03</i><h3>Cyan Means You Can Act</h3><p>The logo’s mid facet is kept for buttons, links, selection and lit keywords. Nothing decorative is ever cyan.</p></div>
+      <div class="pr-c rv"><i>04</i><h3>Proof Sits Beside the Claim</h3><p>Figures, seals and sources stand next to the headline they support: the In Focus card, stat rows, Vector’s numbered sources.</p><span class="tag">New in v3</span></div>
+      <div class="pr-c rv"><i>05</i><h3>The Logo Stays the Logo</h3><p>Header and footer only, never recoloured. The chevron is never a static motif; it moves once, to open onto the owned campus.</p><span class="tag">Amended</span></div>
+      <div class="pr-c rv"><i>06</i><h3>Lines First, Cards for Proof</h3><p>Hairline indexes carry lists. Cards are kept for proof, photographs and tools: In Focus, results, the configurator.</p><span class="tag">Amended</span></div>
+      <div class="pr-c rv"><i>07</i><h3>Motion Explains, Then Settles</h3><p>One easing curve. Feedback under 300 ms. With reduced motion, every module shows its finished state at once.</p></div>
+      <div class="pr-c rv"><i>08</i><h3>Works Untouched</h3><p>Every dynamic module reads as a complete static layout to the executive who scans and never clicks.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 colour -->
+<section class="paper dsec" id="colour" aria-labelledby="col-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab"><span class="ds-n">02</span>Colour</div><h2 id="col-h" class="h2">Navy Dominant, <span class="mu">Sky for Action Only</span></h2></div>
+      <p class="lead">Every pairing below is measured. Ratios are WCAG 2.2 contrast; “large only” means 24px and up, or 19px bold.</p>
+    </div>
+    <div id="swatches"></div>
+  </div>
+</section>
+
+<!-- 03 type -->
+<section class="ink2 dsec" id="type" aria-labelledby="ty-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab" style="color:#67ccf4"><span class="ds-n">03</span>Typography</div><h2 id="ty-h" class="h2">Three Families, <span class="mu">One Disciplined Scale</span></h2></div>
+      <p class="lead">Outfit for headlines and figures, Hanken Grotesk for reading and interface, IBM Plex Mono for labels. Sizes are fluid; the largest value is shown at 1600px and up.</p>
+    </div>
+    <div class="tys">
+      <div class="ty rv"><div class="ty-m"><b>display-hero</b><span>Outfit 300 · clamp(64, 7.6vw, 140) · 0.98 · −0.04em</span></div><div class="ty-s"><span class="hero-h" style="display:block;margin:0;font-size:clamp(48px,7vw,140px)">Technology <span class="mu">Meets Vision</span></span></div></div>
+      <div class="ty rv"><div class="ty-m"><b>display-interior</b><span>Outfit 300 · clamp(48, 4.9vw, 96) · 1.0 · GCC and other interior heroes</span></div><div class="ty-s"><span class="gh-h" style="display:block;font-family:Outfit;font-weight:300;letter-spacing:-.04em">Running in Six <span class="mu">to Eight Weeks</span></span></div></div>
+      <div class="ty rv"><div class="ty-m"><b>h2 · chapter</b><span>Outfit 300 · clamp(42, 4.4vw, 78) · 1.03</span></div><div class="ty-s"><span class="h2" style="display:block;font-family:Outfit;font-weight:300;letter-spacing:-.03em">Proof First. <span class="mu">Promises After.</span></span></div></div>
+      <div class="ty rv"><div class="ty-m"><b>statement</b><span>Outfit 300 · clamp(36, 4vw, 74) · 1.16 · lit word by word on scroll</span></div><div class="ty-s"><p class="stm" style="font-size:clamp(30px,3.4vw,60px)">Ours start on <span class="k">ground we already own</span>.</p></div></div>
+      <div class="ty rv"><div class="ty-m"><b>figure-xl / figure</b><span>Outfit 300 · results 200 · plan 150 · week 104 · stat 86 · tabular numbers</span></div><div class="ty-s" style="display:flex;flex-wrap:wrap;gap:40px;align-items:baseline"><span class="big" style="font-size:clamp(90px,9vw,170px)">5×</span><span class="stat-n">700<em>+</em></span></div></div>
+      <div class="ty rv"><div class="ty-m"><b>h3 · card</b><span>Outfit 400 · 30–34 · 1.1 · In Focus, week card, panels</span></div><div class="ty-s"><span style="font-family:Outfit;font-size:34px;letter-spacing:-.02em;line-height:1.1">Your Own Capability Center, Live in Weeks</span></div></div>
+      <div class="ty rv"><div class="ty-m"><b>lead</b><span>Hanken Grotesk 400 · clamp(19, 1.35vw, 22) · 1.6</span></div><div class="ty-s"><p class="lead">Engineering, operations and offshore delivery for enterprises that cannot afford downtime.</p></div></div>
+      <div class="ty rv"><div class="ty-m"><b>body</b><span>Hanken Grotesk 400 · 19 · 1.6 (18 below 820px)</span></div><div class="ty-s"><p style="color:#d3dce8">We build the team, run the infrastructure, and hand you the controls.</p></div></div>
+      <div class="ty rv"><div class="ty-m"><b>nav · button</b><span>Hanken Grotesk · nav 17/500 · button 18/600</span></div><div class="ty-s" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center"><span style="font-size:17px;font-weight:500">GCC-as-a-Service</span><span style="font-size:18px;font-weight:600">Talk to Us ↗</span></div></div>
+      <div class="ty rv"><div class="ty-m"><b>label · micro</b><span>IBM Plex Mono 500 · 14 and 11–12 · uppercase · 0.1em</span></div><div class="ty-s" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center"><span class="lab">Why XTGlobal</span><span class="lab" style="font-size:11px">W01 / 08</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 layout -->
+<section class="paper dsec" id="layout" aria-labelledby="la-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab"><span class="ds-n">04</span>Layout &amp; Spacing</div><h2 id="la-h" class="h2">Wide, Calm, <span class="mu">Twelve Columns</span></h2></div>
+      <p class="lead">A 1600px container on a fluid gutter. Space between chapters does most of the separating, so borders and boxes rarely need to.</p>
+    </div>
+    <div class="lay">
+      <div class="rv">
+        <div class="gridviz" aria-hidden="true"><span class="gut l"></span><span class="gut r"></span><div class="gv"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="gl1">Gutter · clamp(24, 5vw, 96)</span><span class="gl2">Container · 1600</span></div>
+        <div class="sps" id="spacing"></div>
+      </div>
+      <dl class="kv rv">
+        <div><dt>Container</dt><dd><b>1600px</b> for content; the header bar runs to 1792px.</dd></div>
+        <div><dt>Gutter</dt><dd><b>clamp(24px, 5vw, 96px)</b>, the same on every edge.</dd></div>
+        <div><dt>Chapter</dt><dd><b>clamp(112px, 10vw, 192px)</b> top and bottom; short bands use clamp(96px, 8vw, 150px).</dd></div>
+        <div><dt>Header</dt><dd><b>96px</b> over the hero, <b>80px</b> once solid, <b>76px</b> below 600px.</dd></div>
+        <div><dt>Radius</dt><dd><b>6</b> controls · <b>10</b> thumbnails · <b>12</b> panels · <b>14</b> tiles and cards · <b>16</b> large panels · <b>999</b> tags only.</dd></div>
+        <div><dt>Measure</dt><dd>Lead paragraphs stop at <b>640px</b>; body copy at about 75 characters.</dd></div>
+        <div><dt>Pinned scroll</dt><dd>Industries gallery, bridge (3.6× viewport), Build · Operate · Transfer (3× viewport). Pins are created in page order.</dd></div>
+      </dl>
+    </div>
+    <div class="bps rv">
+      <div class="bp"><b>1800</b><span>Section rail labels stay open.</span></div>
+      <div class="bp"><b>1600</b><span>Section rail appears on long pages.</span></div>
+      <div class="bp"><b>1240</b><span>Menu folds into the burger.</span></div>
+      <div class="bp"><b>1100</b><span>Two-column layouts stack; sticky panels let go.</span></div>
+      <div class="bp"><b>820</b><span>Mobile type; galleries and pins become plain stacks.</span></div>
+      <div class="bp"><b>600</b><span>Compact header; Vector moves to the dock only.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 motion -->
+<section class="ink dsec" id="motion" aria-labelledby="mo-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab" style="color:#67ccf4"><span class="ds-n">05</span>Motion</div><h2 id="mo-h" class="h2">One Curve, <span class="mu">and a Reason for Every Move</span></h2></div>
+      <p class="lead">Everything that enters or moves uses the same expo-out curve. Feedback stays under 300 ms; only motion that explains, such as a scroll story, takes longer.</p>
+    </div>
+    <div class="mo">
+      <div class="rv">
+        <div class="ease">
+          <div class="lab" style="display:flex;justify-content:space-between"><span>ease-out · (.16,1,.3,1)</span><button type="button" class="tl js-ease" style="color:#67ccf4;font-size:15px;min-height:0"><span>Replay</span> <b aria-hidden="true">↻</b></button></div>
+          <svg viewBox="0 0 300 200" role="img" aria-label="The easing curve rises steeply, then settles slowly"><path d="M0 200H300M0 0V200" stroke="rgba(243,241,235,.14)"/><path d="M0 200C48 0 90 0 300 0" fill="none" stroke="#67ccf4" stroke-width="2.5"/><circle cx="48" cy="0" r="4" fill="#1e9bd7"/><circle cx="90" cy="0" r="4" fill="#1e9bd7"/><path d="M0 200L48 0M300 0L90 0" stroke="#1e9bd7" stroke-dasharray="3 4"/></svg>
+          <div class="ease-run" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="durs">
+          <div><code>dur-ui</code><b>240</b><span>Colour, border and background on hover</span></div>
+          <div><code>dur-press</code><b>300</b><span>Index panel, press feedback, focus</span></div>
+          <div><code>dur-line</code><b>500</b><span>Underlines drawing in, row slides</span></div>
+          <div><code>dur-rise</code><b>900</b><span>Blocks rising in on scroll</span></div>
+          <div><code>dur-focus</code><b>1100</b><span>Hero words focusing in</span></div>
+          <div><code>dur-count</code><b>1600</b><span>Stat counters, on load</span></div>
+        </div>
+      </div>
+      <div class="tw rv">
+        <table class="dt">
+          <thead><tr><th scope="col">Pattern</th><th scope="col">Trigger</th><th scope="col">With reduced motion</th></tr></thead>
+          <tbody>
+            <tr class="grp"><td colspan="3">Both pages</td></tr>
+            <tr><td>Loader counter, hero focus-in</td><td>Load, about 1.6 s</td><td>Skipped; page opens finished</td></tr>
+            <tr><td>Stat count-up</td><td>Load, never on scroll</td><td>Final figures</td></tr>
+            <tr><td>Word-lit statement</td><td>Pinned scroll, scrubbed</td><td>All words lit</td></tr>
+            <tr><td>Magnetic buttons, custom cursor</td><td>Fine pointers only</td><td>Off</td></tr>
+            <tr class="grp"><td colspan="3">Homepage</td></tr>
+            <tr><td>In Focus card</td><td>Every 6 s; pauses on hover and focus</td><td>Manual only, by arrows and bars</td></tr>
+            <tr><td>Capability lanes</td><td>Every 6 s with a progress line</td><td>Manual only</td></tr>
+            <tr><td>Industries gallery</td><td>Pinned horizontal scroll</td><td>Vertical stack</td></tr>
+            <tr><td>Bridge: tiles fold into the chevron</td><td>Pinned 3.6×: tiles 0–22%, read to 40%, then open</td><td>Campus photo only</td></tr>
+            <tr><td>Stacked result cards</td><td>Sticky scroll, earlier cards dim</td><td>Plain stack</td></tr>
+            <tr class="grp"><td colspan="3">GCC-as-a-Service</td></tr>
+            <tr><td>Week clock</td><td>Steps W01 to W08 on its own</td><td>Manual only</td></tr>
+            <tr><td>Campus floor plan</td><td>Sticky, builds in six chapters</td><td>All layers drawn</td></tr>
+            <tr><td>Team grid, configurator plan</td><td>Any choice, 500–900 ms</td><td>Instant</td></tr>
+            <tr><td>Build · Operate · Transfer bars</td><td>Pinned scroll or tabs</td><td>Tabs only</td></tr>
+            <tr><td>Scope photo follows the cursor</td><td>Hover, fine pointers</td><td>Off; inline photo on touch</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 components -->
+<section class="paper dsec" id="components" aria-labelledby="co-h">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab"><span class="ds-n">06</span>Components · Shared</div><h2 id="co-h" class="h2">Live Components, <span class="mu">Same Code as the Pages</span></h2></div>
+      <p class="lead">Hover, click and tab through them. Forced states are shown side by side so default, hover, focus and disabled can be compared at a glance.</p>
+    </div>
+    <div class="specs">
+
+      <!-- header -->
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>C01</i>Header</h3><code>.hd · .hd-bar · .hd-start · .tn · .cta · .ic</code></div>
+        <div class="spec-b ink" style="padding:0">
+          <div class="hero-ph" style="min-height:0;border-radius:0">
+            <img src="img/hero.jpg" alt="">
+            <div class="hero-shade"></div>
+            <header class="hd clear" style="background:none">
+              <div class="hd-bar">
+                <div class="hd-start"><div class="xp"><button type="button" class="xp-b" aria-expanded="false" tabindex="-1"><span class="xp-g" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="xp-t">Index</span></button></div><span class="hd-logo"><img src="img/logo-reversed.png" alt="XTGlobal" width="640" height="199"></span></div>
+                <nav class="hd-nav" aria-label="Header example"><span class="tn">Services <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></span><span class="tn on">Industries <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></span><span class="tn">GCC-as-a-Service</span><span class="tn">Investors <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></span></nav>
+                <div class="hd-act"><span class="ic" aria-hidden="true"><svg width="15" height="22" viewBox="0 0 64 100"><path d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="6" stroke-linejoin="round"/><path d="M22 50H64L0 100Z" fill="#c9731f"/></svg></span><span class="cta">Talk to Us <span aria-hidden="true">↗</span></span></div>
+              </div>
+            </header>
+          </div>
+          <header class="hd solid" style="--hd:80px;border-top:1px solid rgba(243,241,235,.08)">
+            <div class="hd-bar">
+              <div class="hd-start"><div class="xp"><button type="button" class="xp-b" aria-expanded="true" tabindex="-1"><span class="xp-g" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="xp-t">Index</span></button></div><span class="hd-logo"><img src="img/logo-reversed.png" alt="XTGlobal" width="640" height="199"></span></div>
+              <nav class="hd-nav" aria-label="Solid header example"><span class="tn">Services</span><span class="tn">Industries</span><span class="tn">GCC-as-a-Service</span><span class="tn">Investors</span></nav>
+              <div class="hd-act"><span class="cta">Talk to Us <span aria-hidden="true">↗</span></span></div>
+            </div>
+          </header>
+        </div>
+        <div class="spec-f"><b>Top:</b> transparent over the hero, 96px, one menu item open with its hairline. <b>Bottom:</b> solid ink at 80px after 160px of scroll. The logo is never boxed or recoloured. The Index switcher is for the contest only.</div>
+      </article>
+
+      <!-- index -->
+      <article class="spec s5 rv">
+        <div class="spec-h"><h3><i>C02</i>Contest Index</h3><code>.xp · .xp-p</code></div>
+        <div class="spec-b ink" style="display:flex;justify-content:center">
+          <nav class="xp-p static" aria-label="Index example"><div class="xp-h"><span>Supporting Documents</span><span>2 documents</span></div><a href="notes.html"><i>01</i><b>Submission Notes</b><span>References, AI layer, what I would add</span><em aria-hidden="true">→</em></a><a href="design-system.html" aria-current="page"><i>02</i><b>Design System</b><span>Blueprint v3 tokens and components</span><em aria-hidden="true">→</em></a></nav>
+        </div>
+        <div class="spec-f">Opens from the small grid button before the logo. Escape or a click outside closes it. Same tab, landing at the top.</div>
+      </article>
+
+      <!-- In Focus -->
+      <article class="spec s7 rv">
+        <div class="spec-h"><h3><i>C03</i>In Focus Card</h3><code>.hcard.v3 · .hs · .hs-badge · .hcard-bars</code></div>
+        <div class="spec-b ink">
+          <aside class="hcard v3" aria-label="In Focus example">
+            <div class="hcard-top"><span class="lab">In Focus</span><div class="hcard-nav"><span class="lab hcard-n"><b>01</b> / 03</span><button type="button" class="hcard-pv js-if" data-d="-1" aria-label="Previous"><span aria-hidden="true">←</span></button><button type="button" class="hcard-nx js-if" data-d="1" aria-label="Next"><span aria-hidden="true">→</span></button></div></div>
+            <div class="hcard-slides" aria-live="polite"><div class="hs"><span class="hs-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V5.5L12 3l8 2.5V21M2.5 21h19M9.5 21v-4.5h5V21M8 8.5h1.5M8 12.5h1.5M14.5 8.5H16M14.5 12.5H16"/></svg></span><span class="hs-k">GCC-as-a-Service</span><h3>Your Own Capability Center, Live in Weeks</h3><p>Start from <strong>10 seats</strong> and go live in <strong>6–8 weeks</strong> on campuses we own, then build, operate and transfer on your terms.</p><a href="gcc.html"><span>Plan your GCC</span><b aria-hidden="true">→</b></a><div class="hs-badge"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5"/><circle cx="20" cy="20" r="14" stroke-dasharray="2 3"/><path d="m14 20.5 4 4 8-9"/></svg><div><b>200,000+ sq ft</b><span>Owned campuses in Visakhapatnam and Hyderabad</span></div></div></div></div>
+            <div class="hcard-bars"><button type="button" aria-label="Item 1"><i style="transform:scaleX(.45)"></i></button><button type="button" aria-label="Item 2"><i></i></button><button type="button" aria-label="Item 3"><i></i></button></div>
+          </aside>
+        </div>
+        <div class="spec-f">The one white card on the ink hero. Icon, kicker, headline, bold figures, one link, a seal with a verifiable fact. <b>Max three items</b>, 6 s each, paused on hover or focus.</div>
+      </article>
+
+      <!-- buttons -->
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>C04</i>Buttons &amp; Text Links</h3><code>.btn.bs · .btn.bn · .btn.bw · .tl</code></div>
+        <div class="spec-b paper">
+          <div class="states">
+            <span></span><span class="hd-row">Default</span><span class="hd-row">Hover</span><span class="hd-row">Focus</span><span class="hd-row">Disabled</span>
+            <span class="sl">Primary</span><span><a href="#components" class="btn bs">Talk to Us <span aria-hidden="true">↗</span></a></span><span><span class="btn bs is-h">Talk to Us <span aria-hidden="true">↗</span></span></span><span><span class="btn bs is-f">Talk to Us <span aria-hidden="true">↗</span></span></span><span><span class="btn bs is-d" aria-disabled="true">Talk to Us <span aria-hidden="true">↗</span></span></span>
+            <span class="sl">Navy</span><span><a href="#components" class="btn bn">Ask Vector <span aria-hidden="true">→</span></a></span><span><span class="btn bn is-h">Ask Vector <span aria-hidden="true">→</span></span></span><span><span class="btn bn is-f">Ask Vector <span aria-hidden="true">→</span></span></span><span><span class="btn bn is-d" aria-disabled="true">Ask Vector <span aria-hidden="true">→</span></span></span>
+            <span class="sl">Text link</span><span><a href="#components" class="tl" style="color:#1b5e9b"><span>Read the case</span> <b aria-hidden="true">→</b></a></span><span><span class="tl is-h" style="color:#1b5e9b"><span>Read the case</span> <b aria-hidden="true">→</b></span></span><span><span class="tl is-f" style="color:#1b5e9b"><span>Read the case</span> <b aria-hidden="true">→</b></span></span><span><span class="tl is-d"><span>Read the case</span> <b aria-hidden="true">→</b></span></span>
+          </div>
+        </div>
+        <div class="spec-b ink">
+          <div class="states">
+            <span class="sl">Primary</span><span><a href="#components" class="btn bs">Configure Your Pod <span aria-hidden="true">→</span></a></span><span><span class="btn bs is-h">Configure Your Pod <span aria-hidden="true">→</span></span></span><span><span class="btn bs is-f">Configure Your Pod <span aria-hidden="true">→</span></span></span><span><span class="btn bs is-d" aria-disabled="true">Configure Your Pod <span aria-hidden="true">→</span></span></span>
+            <span class="sl">Text link</span><span><a href="#components" class="tl" style="color:#fff"><span>Tour the Campus</span> <b aria-hidden="true">↓</b></a></span><span><span class="tl is-h" style="color:#fff"><span>Tour the Campus</span> <b aria-hidden="true">↓</b></span></span><span><span class="tl is-f" style="color:#fff"><span>Tour the Campus</span> <b aria-hidden="true">↓</b></span></span><span><span class="tl is-d"><span>Tour the Campus</span> <b aria-hidden="true">↓</b></span></span>
+          </div>
+        </div>
+        <div class="spec-b" style="background:#1b5e9b;color:#fff">
+          <div class="states">
+            <span class="sl" style="color:#cfe2f5">On sky-700</span><span><a href="#components" class="btn bw">Book a Discovery Call <span aria-hidden="true">↗</span></a></span><span><span class="btn bw is-h">Book a Discovery Call <span aria-hidden="true">↗</span></span></span><span><span class="btn bw is-f" style="outline-color:#fff">Book a Discovery Call <span aria-hidden="true">↗</span></span></span><span><span class="btn bw is-d" style="background:rgba(255,255,255,.2);color:#cfe2f5" aria-disabled="true">Book a Discovery Call <span aria-hidden="true">↗</span></span></span>
+          </div>
+        </div>
+        <div class="spec-f">56px high (52 here), 6px corners, 18px semibold. On hover the lighter fill rises from below in 500 ms. <b>Focus is a 3px ring</b>: sky-700 on paper, sky-400 on ink, white on sky-700. ↗ leaves the page, → stays on it.</div>
+      </article>
+
+      <!-- headings + stats -->
+      <article class="spec s7 rv">
+        <div class="spec-h"><h3><i>C05</i>Chapter Heading &amp; Stats</h3><code>.lab · .h2 .mu · .stats · .stat</code></div>
+        <div class="spec-b ink">
+          <div class="lab" style="margin-bottom:20px">Why XTGlobal</div>
+          <h2 class="h2" style="font-size:clamp(34px,3.2vw,56px)">Quietly Running Critical Systems <span class="mu">for 25 Years</span></h2>
+          <div class="stats" style="margin-top:44px">
+            <div class="stat"><div class="stat-n"><span class="js-count" data-to="25">25</span><em>+</em></div><div class="stat-l">Years in business</div></div>
+            <div class="stat"><div class="stat-n"><span class="js-count" data-to="200">200</span><em>+</em></div><div class="stat-l">Programs delivered</div></div>
+            <div class="stat"><div class="stat-n"><span class="js-count" data-to="700">700</span><em>+</em></div><div class="stat-l">Qualified professionals</div></div>
+            <div class="stat"><div class="stat-n">$<span class="js-count" data-to="50">50</span><em>M</em></div><div class="stat-l">Annual revenue</div></div>
+          </div>
+        </div>
+        <div class="spec-f">The unit sits in sky-300 beside the figure. Counters run once, on load, so the first screen never shows half a number. <button type="button" class="tl js-recount" style="color:#1b5e9b;font-size:15px;min-height:0;display:inline-flex"><span>Replay</span> <b aria-hidden="true">↻</b></button></div>
+      </article>
+
+      <!-- vector -->
+      <article class="spec s5 rv">
+        <div class="spec-h"><h3><i>C06</i>Vector, the Avatar</h3><code>.vmark · .think · .dock</code></div>
+        <div class="spec-b ink2">
+          <div class="av-row">
+            <div class="av"><svg class="vmark" width="52" height="80" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg><span class="lab">Idle</span></div>
+            <div class="av think"><svg class="vmark" width="52" height="80" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg><span class="lab">Thinking</span></div>
+            <div class="av"><button type="button" class="dock" aria-label="Vector dock example"><svg class="vmark" width="26" height="40" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg></button><span class="lab">Dock · hover me</span></div>
+          </div>
+        </div>
+        <div class="spec-f">Two amber planes, upper outlined, lower solid; our own drawing. The planes part while it thinks. Amber is reserved for Vector and live markers, never for buttons.</div>
+      </article>
+
+      <!-- vector strip -->
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>C07</i>Vector Invitation</h3><code>.vstrip · .vqs · .vq</code></div>
+        <div class="spec-b ink" style="padding:0">
+          <div class="vstrip" style="border-top:0"><div class="vstrip-in" style="padding-left:clamp(24px,3vw,44px);padding-right:clamp(24px,3vw,44px)">
+            <svg class="vmark" width="30" height="46" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg>
+            <p class="vstrip-p">Meet Vector, our guide. <span class="mu">Ask it anything about how we deliver.</span></p>
+            <div class="vqs"><button type="button" class="vq"><span>How fast can you stand up a GCC?</span><span class="qa" aria-hidden="true">→</span></button><button type="button" class="vq"><span>Which certifications do you hold?</span><span class="qa" aria-hidden="true">→</span></button><button type="button" class="vq"><span>Where are your teams?</span><span class="qa" aria-hidden="true">→</span></button></div>
+          </div></div>
+        </div>
+        <div class="spec-f">Suggested questions are plain text rows divided by hairlines, never pills. They stack below 820px.</div>
+      </article>
+
+      <!-- assistant -->
+      <article class="spec s6 rv">
+        <div class="spec-h"><h3><i>C08</i>AI Answer Pattern</h3><code>.pn · .me · .sk · .src · .disc · .pn-acts</code></div>
+        <div class="spec-b paper">
+          <div class="pn" role="group" aria-label="Assistant example">
+            <div class="pn-h"><div class="pn-t"><svg class="vmark" width="22" height="34" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg><div><b>Vector</b><span>Answers from our own pages</span></div></div><span class="pn-x" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13"/></svg></span></div>
+            <div class="pn-b">
+              <div class="me">How fast can you stand up a GCC?</div>
+              <div class="js-ans">
+                <div class="sk" style="width:92%"></div><div class="sk" style="width:84%;margin-top:8px"></div><div class="sk" style="width:60%;margin-top:8px"></div>
+              </div>
+              <button type="button" class="tl js-stream" style="color:#1b5e9b;font-size:15px;min-height:0"><span>Play the answer</span> <b aria-hidden="true">▸</b></button>
+            </div>
+          </div>
+        </div>
+        <div class="spec-f"><b>Four parts, always:</b> a skeleton while it thinks, the answer with numbered source chips from XTGlobal’s pages, a plain machine-written disclosure, and a route to a person.</div>
+      </article>
+
+      <!-- I am here for -->
+      <article class="spec s6 rv">
+        <div class="spec-h"><h3><i>C09</i>“I Am Here As…” Selector</h3><code>.iam-p · .opts · .opt</code></div>
+        <div class="spec-b paper">
+          <p class="iam-p">I am here as <span class="opts js-opts"><button type="button" class="opt on" aria-pressed="true">a CIO</button><span class="sep"> / </span><button type="button" class="opt" aria-pressed="false">a procurement lead</button><span class="sep"> or </span><button type="button" class="opt" aria-pressed="false">an investor</button></span>.</p>
+        </div>
+        <div class="spec-f">Choices are words inside a sentence. The chosen word darkens and gains a 3px sky underline; the rest stay quiet. It reshapes what follows; the page still reads in full without it.</div>
+      </article>
+
+      <!-- lanes -->
+      <article class="spec s6 rv">
+        <div class="spec-h"><h3><i>C10</i>Lane Index</h3><code>.lane-list · .lr · .lr.on</code></div>
+        <div class="spec-b paper">
+          <div class="lane-list js-lanes">
+            <button type="button" class="lr"><span class="ln">01</span><span class="lt">Application &amp; Product Engineering</span><span class="ld">Platforms, products and modernisation, built to your standards.</span></button>
+            <button type="button" class="lr on"><span class="ln">02</span><span class="lt">Managed Services &amp; IT Operations</span><span class="ld">Round-the-clock run of cloud, infrastructure and Oracle estates.</span></button>
+            <button type="button" class="lr"><span class="ln">03</span><span class="lt">Data &amp; Applied AI</span><span class="ld">Data platforms, analytics and automation that earn their keep.</span></button>
+          </div>
+        </div>
+        <div class="spec-f">Hairlines, not boxes. The active row slides 12px, turns sky-700 and draws a 6 s progress line before the next one takes over.</div>
+      </article>
+
+      <!-- photo tile -->
+      <article class="spec s6 rv">
+        <div class="spec-h"><h3><i>C11</i>Photo Tile</h3><code>.bx · .bx-txt · .tags · .bx.sel</code></div>
+        <div class="spec-b ink">
+          <a href="index.html" class="bx sel" data-ind="hls">
+            <div class="bx-img"><img src="img/healthcare.jpg" alt="Atrium under an arched glass ceiling"></div>
+            <div class="bx-txt"><div class="lab">02 · Providers, payers, MedTech</div><h3>Healthcare &amp; Life Sciences</h3><p>HIPAA-aligned engineering, revenue cycle operations and IT service automation.</p><div class="tags"><span>Revenue cycle</span><span>ITSM automation</span><span>HIPAA</span></div></div>
+          </a>
+        </div>
+        <div class="spec-f">Desaturated architecture under a navy fade. The “Picked for you” ring appears when the selector matches the industry. The photo scales 5% on hover.</div>
+      </article>
+
+      <!-- form -->
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>C12</i>Form Field</h3><code>.fld · .fld.bad · .ferr</code></div>
+        <div class="spec-b ink2">
+          <div class="fld-grid">
+            <div class="fld-st"><span class="sl">Default</span><div class="fld"><input id="f1" placeholder=" "><label for="f1">Work email</label></div></div>
+            <div class="fld-st"><span class="sl">Focus, filled</span><div class="fld focus"><input id="f2" placeholder=" " value="dana@company.com"><label for="f2">Work email</label></div></div>
+            <div class="fld-st"><span class="sl">Error</span><div class="fld bad"><input id="f3" placeholder=" " value="dana@"><label for="f3">Work email</label></div><p class="ferr">Please add a full email address.</p></div>
+          </div>
+        </div>
+        <div class="spec-f">The label floats up on focus or once filled. A 2px sky-300 line draws in from the left. Errors always carry words, never colour alone, and the field shakes once.</div>
+      </article>
+
+      <!-- delivery band -->
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>C13</i>Live Delivery Band</h3><code>.sunr · .trk · .bar · .now</code></div>
+        <div class="spec-b paper">
+          <div class="sun-rows" style="margin-top:0" id="sun-demo"></div>
+          <div class="sun-axis lab ds-axis"><div class="axis"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div></div>
+        </div>
+        <div class="spec-f">Each office’s working hours drawn on one 24-hour track in your local time, with an amber “now” line that moves every minute. Shown here with this device’s clock.</div>
+      </article>
+
+      <!-- result card -->
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>C14</i>Result Card</h3><code>.rc · .rc-light · .big · .rr</code></div>
+        <div class="spec-b paper">
+          <div class="rc rc-light" style="position:relative;top:auto;min-height:0">
+            <div class="rc-img"><img src="img/healthcare.jpg" alt=""></div>
+            <div class="rc-a"><div class="lab">Case 02 · IT service management with RPA</div><h3>MedTech Company</h3><p class="rc-d">Ticket triage, routing and routine fixes automated across the service desk, with people kept for the work that needs judgement.</p></div>
+            <div class="rc-b"><div class="big">5×</div><div class="big-l">service desk productivity</div><div class="rr"><span>Tickets resolved automatically</span><b>60% → 90%</b></div><div class="rr"><span>Resolution time</span><b>¼ of before</b></div><div class="rr"><span>Error rate</span><b>under 1%</b></div></div>
+          </div>
+        </div>
+        <div class="spec-f">Three cards stack as you scroll; the middle one, shown here, turns white (.rc-light). Real figures from xtglobal.com case studies, client names withheld.</div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- 07 GCC kit -->
+<section class="ink2 dsec" id="gcc-kit" aria-labelledby="gk-h" style="border-top:3px solid #1e9bd7">
+  <div class="w">
+    <div class="ds-head">
+      <div><div class="lab" style="color:#67ccf4"><span class="ds-n">07</span>Components · GCC-as-a-Service</div><h2 id="gk-h" class="h2">The Interior Kit, <span class="mu">New in v3</span></h2></div>
+      <p class="lead">Built for the flagship page and reusable on any service detail template: a clock for the promise, a plan for the proof, and tools that turn choices into a document.</p>
+    </div>
+    <div class="specs">
+
+      <article class="spec s5 rv">
+        <div class="spec-h"><h3><i>G01</i>Week Clock</h3><code>.hcard.clock · .ck-big · .ck-segs</code></div>
+        <div class="spec-b ink">
+          <aside class="hcard v3 clock" aria-label="Week clock example">
+            <div class="hcard-top"><span class="lab">From Signature to Live</span><div class="hcard-nav"><button type="button" class="js-wk" data-d="-1" aria-label="Previous week"><span aria-hidden="true">←</span></button><button type="button" class="js-wk" data-d="1" aria-label="Next week"><span aria-hidden="true">→</span></button></div></div>
+            <div class="ck-face" aria-live="polite">
+              <div class="ck-big"><span class="ck-w">W</span><span class="ck-n js-wn">04</span><span class="ck-of">/ 08</span></div>
+              <div class="hs-k js-wk-k">Hiring</div>
+              <h3 class="ck-h js-wk-h">Your Interviewers, Every Panel</h3>
+              <p class="ck-p js-wk-p">We source to your role mix and you approve every hire. Hiring is the critical path.</p>
+            </div>
+            <div class="ck-segs js-segs" role="group" aria-label="Weeks"></div>
+            <div class="hs-badge"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5"/><circle cx="20" cy="20" r="14" stroke-dasharray="2 3"/><path d="m14 20.5 4 4 8-9"/></svg><div><b>Indicative plan, 25-person pod</b><span>Shape your own in the configurator</span></div></div>
+          </aside>
+        </div>
+        <div class="spec-f">The In Focus card’s sibling for a timeline: one big week number, the stage, one line. Labels now pass AA.</div>
+      </article>
+
+      <article class="spec s7 rv">
+        <div class="spec-h"><h3><i>G02</i>Campus Floor Plan</h3><code>.fig-frame · .plan · .hot · .hot.cur</code></div>
+        <div class="spec-b ink">
+          <div class="fig-frame">
+            <div class="fig-top"><span class="lab">Visakhapatnam campus · Floor 3</span><span class="lab fig-step">Step <b>02</b> / 06</span></div>
+            <svg class="plan-mini" viewBox="0 0 640 330" role="img" aria-label="A floor plan with one highlighted client suite, a badge door and two hotspots">
+              <rect x="10" y="10" width="620" height="310" rx="6" fill="none" stroke="rgba(143,166,194,.35)"/>
+              <rect x="30" y="30" width="180" height="120" rx="4" fill="rgba(143,166,194,.06)" stroke="rgba(143,166,194,.3)"/><text class="t-s" x="44" y="54" style="font-size:12px;fill:#8fa6c2">CLIENT B</text>
+              <rect x="230" y="30" width="180" height="120" rx="4" fill="rgba(143,166,194,.06)" stroke="rgba(143,166,194,.3)"/><text x="244" y="54" style="font-size:12px;fill:#8fa6c2">CLIENT C</text>
+              <rect x="30" y="170" width="380" height="130" rx="4" fill="rgba(30,155,215,.16)" stroke="#67ccf4" stroke-width="1.5"/><text x="46" y="196" style="font-size:14px;fill:#67ccf4;font-weight:500">YOUR SUITE · 25 SEATS</text>
+              <g fill="#1e9bd7" opacity=".85"><rect x="50" y="215" width="22" height="14" rx="2"/><rect x="80" y="215" width="22" height="14" rx="2"/><rect x="110" y="215" width="22" height="14" rx="2"/><rect x="140" y="215" width="22" height="14" rx="2"/><rect x="170" y="215" width="22" height="14" rx="2"/><rect x="200" y="215" width="22" height="14" rx="2"/><rect x="50" y="245" width="22" height="14" rx="2"/><rect x="80" y="245" width="22" height="14" rx="2"/><rect x="110" y="245" width="22" height="14" rx="2"/><rect x="140" y="245" width="22" height="14" rx="2"/><rect x="170" y="245" width="22" height="14" rx="2"/><rect x="200" y="245" width="22" height="14" rx="2"/></g>
+              <rect x="244" y="156" width="12" height="18" rx="2" fill="#071528" stroke="#67ccf4"/><circle class="badge-led" cx="250" cy="162" r="2.4" fill="#67ccf4"/><text x="262" y="166" style="font-size:12px;fill:#8fa6c2">BADGE ACCESS</text>
+              <rect x="430" y="30" width="180" height="270" rx="4" fill="none" stroke="rgba(143,166,194,.45)" stroke-dasharray="4 4"/><text x="446" y="54" style="font-size:12px;fill:#8fa6c2">SHARED AMENITIES</text>
+              <path class="net-flow" d="M410 235H520V120" fill="none" stroke="#67ccf4" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <g class="hot seen cur" transform="translate(330 235)" tabindex="0" role="button" aria-label="Hotspot 2, your room"><circle r="15"/><text text-anchor="middle" y="5">2</text></g>
+              <g class="hot seen" transform="translate(520 120)" tabindex="0" role="button" aria-label="Hotspot 3, your network"><circle r="15"/><text text-anchor="middle" y="5">3</text></g>
+            </svg>
+            <div class="fig-foot"><span class="note">Your room</span><div class="fig-bar"><i style="transform:scaleX(.33)"></i></div></div>
+          </div>
+        </div>
+        <div class="spec-f">Mono labels, hairline walls, the client’s suite in sky. Hotspots are numbered buttons; the current one fills sky-300. Marching dashes show a live connection.</div>
+      </article>
+
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>G03</i>Pod Tabs &amp; Team Grid</h3><code>.pz-tabs · .pz-tab · .pz-grid · .pz-legend</code></div>
+        <div class="spec-b paper">
+          <div class="pz" style="margin-top:0">
+            <div class="pz-tabs js-pz" role="tablist" aria-label="Pod model example"></div>
+            <div class="pz-body" style="grid-template-columns:minmax(0,1fr)">
+              <div class="pz-grid-wrap"><div class="pz-grid-h"><span class="lab">A 60-person pod, seat by seat</span><span class="lab pz-shift js-pz-shift"></span></div><div class="pz-grid js-pz-grid" aria-hidden="true"></div><div class="pz-legend js-pz-leg"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="spec-f">Tabs follow the lane pattern: a 3px sky rule draws across the chosen pod. Sixty seats recolour by role in a staggered wave, using the five role tints.</div>
+      </article>
+
+      <article class="spec s5 rv">
+        <div class="spec-h"><h3><i>G04</i>Configurator Controls</h3><code>.seg · .seg-pod · .rng · .presets</code></div>
+        <div class="spec-b ink2">
+          <form class="cfg-in" onsubmit="return false" aria-label="Controls example">
+            <fieldset><legend class="lab">01 · Pod model</legend><div class="seg seg-pod js-seg"><button type="button" aria-pressed="false"><b>Innovation</b><span>Build new</span></button><button type="button" aria-pressed="false"><b>Operational</b><span>Run and support</span></button><button type="button" aria-pressed="true"><b>Hybrid</b><span>Build and run</span></button></div></fieldset>
+            <fieldset><legend class="lab">02 · Team size</legend><div class="size-row"><output class="size-n js-size-n">25</output><span class="size-u">people at full strength</span></div><input type="range" class="rng js-rng" min="10" max="120" step="5" value="25" aria-label="Team size example" style="--p:13.6%"><div class="presets js-seg"><button type="button" aria-pressed="false">Starter · 10</button><button type="button" aria-pressed="true">Team · 25</button><button type="button" aria-pressed="false">Center · 60</button></div></fieldset>
+            <fieldset><legend class="lab">03 · Controls</legend><div class="seg js-seg"><button type="button" aria-pressed="true">Standard</button><button type="button" aria-pressed="false">Regulated<span>HIPAA · SSAE 18</span></button></div></fieldset>
+          </form>
+        </div>
+        <div class="spec-f">Selected options invert to paper on ink. The slider track fills in sky-300 to the thumb.</div>
+      </article>
+
+      <article class="spec s7 rv">
+        <div class="spec-h"><h3><i>G05</i>Plan Output</h3><code>.vx · .go · .gantt · .gt-r.crit · .gt-ms · .shape-bar</code></div>
+        <div class="spec-b ink2">
+          <div class="cfg-out">
+            <div class="vx"><svg class="vmark" width="22" height="34" viewBox="0 0 64 100" aria-hidden="true"><path class="vt" d="M0 0L64 50H22Z" fill="none" stroke="#c9731f" stroke-width="5" stroke-linejoin="round"/><path class="vb" d="M22 50H64L0 100Z" fill="#c9731f"/></svg><p>Visakhapatnam has ready-built suites, so fit-out drops to two weeks. Go-live moves in to week 6.</p></div>
+            <div class="go"><div class="go-n">6<em>weeks</em></div><div class="go-s"><div class="go-l">to go live</div><div class="go-d">Hybrid pod, 25 people, Visakhapatnam</div></div></div>
+            <div class="gantt">
+              <div class="gt-axis lab"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span></div>
+              <div class="gt-r"><span class="gt-t">Discovery and pod design</span><span class="gt-k"><i class="gt-b" style="left:0;width:12.5%"></i></span></div>
+              <div class="gt-r"><span class="gt-t">Dedicated room fit-out</span><span class="gt-k"><i class="gt-b" style="left:12.5%;width:25%"></i></span></div>
+              <div class="gt-r crit"><span class="gt-t">Hiring to 25 seats</span><span class="gt-k"><i class="gt-b" style="left:12.5%;width:43.75%"></i></span></div>
+              <div class="gt-r"><span class="gt-t">Onboarding and knowledge transfer</span><span class="gt-k"><i class="gt-b" style="left:37.5%;width:31.25%"></i></span></div>
+              <div class="gt-r ms"><span class="gt-t">Go live, controls to you</span><span class="gt-k"><i class="gt-ms" style="left:75%"></i></span></div>
+            </div>
+            <div class="shape"><div class="lab">Team shape</div><div class="shape-bar"><i style="width:35%;background:#d5e9fb"></i><i style="width:27%;background:#93c6ef"></i><i style="width:14%;background:#5d93cc"></i><i style="width:13%;background:#3c6aa6"></i><i style="width:11%;background:#f3f1eb"></i></div></div>
+          </div>
+        </div>
+        <div class="spec-f">Vector narrates what each change did, in amber. The critical path is solid sky; go-live is a diamond. Timings are the assumptions listed in the notes, Appendix B.</div>
+      </article>
+
+      <article class="spec s7 rv">
+        <div class="spec-h"><h3><i>G06</i>Build · Operate · Transfer Bars</h3><code>.bot-phases · .br · .br-x · .br-y</code></div>
+        <div class="spec-b ink">
+          <div class="bot-phases js-bot" role="tablist" aria-label="Phase example" style="--f:0"><button type="button" role="tab" aria-selected="true" class="on" data-p="0"><b>Build</b><span>Weeks 1 to 8</span></button><button type="button" role="tab" aria-selected="false" data-p="1"><b>Operate</b><span>From go-live</span></button><button type="button" role="tab" aria-selected="false" data-p="2"><b>Transfer</b><span>When you choose</span></button></div>
+          <div class="bot-key lab" style="margin:28px 0 18px"><span><i class="k-x"></i>Run by <span class="nb">XTGlobal</span></span><span><i class="k-y"></i>Owned by you</span></div>
+          <div class="bot-rows js-bot-rows"></div>
+        </div>
+        <div class="spec-f">On the page these bars are scrubbed by a pinned scroll; tabs give the same control by click or keyboard.</div>
+      </article>
+
+      <article class="spec s5 rv">
+        <div class="spec-h"><h3><i>G07</i>Section Rail &amp; Toast</h3><code>.rail · .rail a.on · .toast</code></div>
+        <div class="spec-b paper" style="display:flex;flex-direction:column;gap:36px">
+          <nav class="rail show" aria-label="Rail example"><a href="#gcc-kit"><span>Overview</span></a><a href="#gcc-kit" class="on"><span>The campus</span></a><a href="#gcc-kit"><span>Pod models</span></a><a href="#gcc-kit"><span>Configure</span></a><a href="#gcc-kit"><span>Your controls</span></a></nav>
+          <div><span class="toast" role="status">Plan copied. Paste it into an email or a doc.</span></div>
+        </div>
+        <div class="spec-f">The rail shows from 1600px on long pages; the current chapter’s line grows to 34px in sky. Toasts confirm quiet actions for 3 s.</div>
+      </article>
+
+      <article class="spec s6 rv">
+        <div class="spec-h"><h3><i>G08</i>Scope Row</h3><code>.scope · .sc · hover</code></div>
+        <div class="spec-b paper">
+          <div class="scope" style="margin-top:0">
+            <div class="sc"><span class="sc-n lab">01</span><span class="sc-t">Product and Platform Engineering</span><span class="sc-d">New builds and modernisation</span><span class="sc-a" aria-hidden="true">→</span></div>
+            <div class="sc hov"><span class="sc-n lab">02</span><span class="sc-t">IT Operations and Service Desk</span><span class="sc-d">Round-the-clock run</span><span class="sc-a" aria-hidden="true">→</span></div>
+          </div>
+        </div>
+        <div class="spec-f">Row two shows hover: the title shifts 16px into sky-700, a rule draws above, and on the page a photo follows the cursor.</div>
+      </article>
+
+      <article class="spec s6 rv">
+        <div class="spec-h"><h3><i>G09</i>FAQ</h3><code>.fq · .fq.open · .fq-i</code></div>
+        <div class="spec-b paper">
+          <div class="faq js-faq">
+            <div class="fq open"><h3><button type="button" aria-expanded="true"><span class="fq-n lab">01</span><span class="fq-q">How fast can you really go live?</span><span class="fq-i" aria-hidden="true"></span></button></h3><div class="fa"><p>Six to eight weeks from signature to a live team. Six is the base; size, controls and a second site can each add a week.</p></div></div>
+            <div class="fq"><h3><button type="button" aria-expanded="false"><span class="fq-n lab">02</span><span class="fq-q">Can we visit before we sign?</span><span class="fq-i" aria-hidden="true"></span></button></h3><div class="fa" hidden><p>Yes, and we recommend it.</p></div></div>
+          </div>
+        </div>
+        <div class="spec-f">The plus turns to a minus; the open question takes sky-700. Answers are real buttons with aria-expanded.</div>
+      </article>
+
+      <article class="spec rv">
+        <div class="spec-h"><h3><i>G10</i>Closing Call to Action</h3><code>.talk · .cal · .cal-row · .bw</code></div>
+        <div class="spec-b paper">
+          <div class="talk">
+            <div class="talk-in">
+              <div><div class="lab" style="color:#cfe2f5">Next step</div><h2 class="h2" style="font-size:clamp(34px,3.2vw,56px)">Talk to a GCC Lead <span class="mu">This Week</span></h2></div>
+              <div class="talk-a"><a href="gcc.html" class="btn bw">Book a Discovery Call <span aria-hidden="true">↗</span></a></div>
+              <div class="cal"><div class="lab">If you sign this week</div><div class="cal-row"><div><span class="lab">Week one starts</span><b class="js-cal-a">Mon</b></div><div class="cal-line" aria-hidden="true"><i></i></div><div><span class="lab">Your pod goes live</span><b class="js-cal-b">Mon</b></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="spec-f">The only chapter on sky-700. Dates are worked out from today; whether to show them this concretely is a question for XTGlobal in the notes.</div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="dft">
+  <div class="dft-in">
+    <span>Blueprint v3 · XTGlobal design system · contest entry</span>
+    <nav aria-label="Entry pages"><a href="index.html">Homepage</a><a href="gcc.html">GCC-as-a-Service</a><a href="notes.html">Submission Notes</a><a href="design-system.html" aria-current="page">Design System</a></nav>
+  </div>
+</footer>
+
+<script src="js/pack.js"></script>
+<script src="js/docs.js"></script>
+<script src="js/ds.js"></script>
+</body>
+</html>
